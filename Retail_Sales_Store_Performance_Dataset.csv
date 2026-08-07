@@ -1,0 +1,1001 @@
+OrderID,OrderDate,CustomerID,Category,Product,Quantity,UnitPrice,Discount,Sales,Profit,Region,State
+O00001,2025-11-24,C0053,Office Supplies,Product 44,5,2106,0.05,10003.5,849.14,North,Delhi
+O00002,2025-10-07,C0014,Electronics,Product 36,1,867,0.05,823.65,89.09,North,Punjab
+O00003,2025-04-12,C0082,Furniture,Product 45,10,2378,0.0,23780.0,5700.11,West,Maharashtra
+O00004,2025-08-05,C0050,Electronics,Product 23,4,2857,0.0,11428.0,836.37,East,Odisha
+O00005,2025-06-26,C0194,Office Supplies,Product 6,8,4492,0.0,35936.0,10539.27,East,West Bengal
+O00006,2025-10-10,C0149,Office Supplies,Product 6,4,669,0.0,2676.0,576.19,East,Odisha
+O00007,2025-04-30,C0108,Furniture,Product 43,8,3088,0.05,23468.8,3345.37,North,Punjab
+O00008,2025-05-17,C0286,Office Supplies,Product 15,4,1438,0.15,4889.2,708.27,North,Delhi
+O00009,2025-12-17,C0109,Electronics,Product 37,1,2684,0.15,2281.4,266.78,East,West Bengal
+O00010,2025-06-11,C0288,Furniture,Product 35,8,1270,0.1,9144.0,776.39,South,Tamil Nadu
+O00011,2025-05-15,C0025,Furniture,Product 8,4,1233,0.2,3945.6,684.08,West,Gujarat
+O00012,2025-03-20,C0240,Office Supplies,Product 34,2,3252,0.15,5528.4,1100.0,South,Tamil Nadu
+O00013,2025-05-09,C0223,Office Supplies,Product 11,9,2285,0.1,18508.5,1441.59,North,Delhi
+O00014,2025-08-21,C0153,Office Supplies,Product 41,3,4258,0.0,12774.0,3418.7,North,Punjab
+O00015,2025-09-17,C0166,Furniture,Product 32,3,4518,0.2,10843.2,3032.01,South,Karnataka
+O00016,2025-01-10,C0041,Furniture,Product 6,4,574,0.05,2181.2,587.84,North,Punjab
+O00017,2025-09-06,C0217,Electronics,Product 14,8,4603,0.05,34982.8,4067.25,North,Delhi
+O00018,2025-10-04,C0127,Furniture,Product 15,6,3688,0.2,17702.4,2883.22,South,Tamil Nadu
+O00019,2025-02-02,C0037,Office Supplies,Product 46,9,1985,0.2,14292.0,1501.44,East,West Bengal
+O00020,2025-11-20,C0143,Electronics,Product 43,1,2806,0.0,2806.0,500.98,North,Delhi
+O00021,2025-09-06,C0243,Office Supplies,Product 27,10,4820,0.15,40970.0,4537.4,South,Karnataka
+O00022,2025-04-08,C0028,Office Supplies,Product 44,7,3002,0.15,17861.9,2728.86,North,Delhi
+O00023,2025-12-01,C0275,Furniture,Product 29,6,995,0.05,5671.5,555.23,North,Delhi
+O00024,2025-03-13,C0282,Furniture,Product 7,8,2146,0.0,17168.0,2760.32,West,Maharashtra
+O00025,2025-01-26,C0206,Electronics,Product 4,3,3429,0.15,8743.95,1489.44,North,Delhi
+O00026,2025-03-26,C0285,Furniture,Product 43,5,3827,0.1,17221.5,2682.28,West,Maharashtra
+O00027,2025-09-07,C0032,Furniture,Product 48,4,579,0.2,1852.8,433.43,South,Karnataka
+O00028,2025-06-10,C0261,Office Supplies,Product 6,8,4219,0.2,27001.6,2412.81,North,Delhi
+O00029,2025-04-06,C0292,Office Supplies,Product 16,4,3407,0.0,13628.0,3889.42,North,Delhi
+O00030,2025-10-24,C0134,Furniture,Product 14,10,4730,0.2,37840.0,4884.86,North,Delhi
+O00031,2025-12-09,C0038,Furniture,Product 1,7,1172,0.1,7383.6,1213.17,East,West Bengal
+O00032,2025-08-23,C0179,Office Supplies,Product 5,4,4244,0.1,15278.4,1269.85,North,Delhi
+O00033,2025-05-06,C0271,Electronics,Product 1,8,4550,0.1,32760.0,6647.64,East,Odisha
+O00034,2025-12-08,C0080,Electronics,Product 18,5,1045,0.0,5225.0,1231.03,East,West Bengal
+O00035,2025-05-25,C0027,Electronics,Product 6,5,4240,0.15,18020.0,2032.3,South,Tamil Nadu
+O00036,2025-11-21,C0135,Electronics,Product 11,1,2832,0.05,2690.4,563.04,West,Gujarat
+O00037,2025-08-15,C0190,Electronics,Product 38,2,1321,0.2,2113.6,124.72,West,Maharashtra
+O00038,2025-10-10,C0021,Electronics,Product 23,1,2625,0.1,2362.5,649.09,South,Tamil Nadu
+O00039,2025-04-18,C0122,Furniture,Product 11,9,3429,0.2,24688.8,5860.37,South,Karnataka
+O00040,2025-04-01,C0056,Electronics,Product 25,6,3472,0.05,19790.4,2309.57,West,Maharashtra
+O00041,2025-01-20,C0117,Electronics,Product 15,8,2964,0.1,21340.8,5444.77,West,Maharashtra
+O00042,2025-01-13,C0261,Furniture,Product 26,5,668,0.1,3006.0,414.19,South,Tamil Nadu
+O00043,2025-12-14,C0136,Electronics,Product 3,5,1562,0.2,6248.0,1815.88,East,West Bengal
+O00044,2025-02-25,C0060,Office Supplies,Product 25,6,3674,0.2,17635.2,5221.06,West,Gujarat
+O00045,2025-10-23,C0276,Electronics,Product 44,7,113,0.2,632.8,178.07,South,Tamil Nadu
+O00046,2025-12-10,C0064,Furniture,Product 47,2,2804,0.2,4486.4,576.41,South,Tamil Nadu
+O00047,2025-06-03,C0216,Furniture,Product 43,7,2522,0.2,14123.2,1155.59,East,Odisha
+O00048,2025-07-14,C0221,Furniture,Product 38,9,103,0.1,834.3,101.56,South,Tamil Nadu
+O00049,2025-11-07,C0087,Furniture,Product 43,8,1850,0.2,11840.0,1992.63,East,Odisha
+O00050,2025-02-13,C0076,Electronics,Product 2,4,2642,0.05,10039.6,2526.37,East,Odisha
+O00051,2025-01-24,C0295,Office Supplies,Product 13,2,3830,0.15,6511.0,1767.96,South,Tamil Nadu
+O00052,2025-12-23,C0055,Furniture,Product 50,4,1308,0.0,5232.0,1429.2,West,Gujarat
+O00053,2025-08-06,C0063,Office Supplies,Product 30,9,3905,0.0,35145.0,6654.76,South,Karnataka
+O00054,2025-03-10,C0281,Furniture,Product 29,10,4235,0.15,35997.5,9274.48,West,Gujarat
+O00055,2025-03-23,C0123,Furniture,Product 18,4,2371,0.2,7587.2,1298.54,West,Gujarat
+O00056,2025-08-14,C0042,Electronics,Product 9,5,2851,0.1,12829.5,3505.75,North,Punjab
+O00057,2025-03-19,C0170,Office Supplies,Product 35,3,1852,0.0,5556.0,854.05,South,Tamil Nadu
+O00058,2025-08-27,C0011,Electronics,Product 49,7,3290,0.2,18424.0,5278.76,West,Maharashtra
+O00059,2025-10-22,C0215,Electronics,Product 35,6,2546,0.15,12984.6,3419.65,West,Gujarat
+O00060,2025-10-07,C0173,Electronics,Product 43,5,3670,0.15,15597.5,893.05,South,Tamil Nadu
+O00061,2025-12-14,C0289,Furniture,Product 43,3,4475,0.0,13425.0,3715.13,West,Maharashtra
+O00062,2025-01-14,C0168,Electronics,Product 14,8,1588,0.0,12704.0,1461.46,North,Punjab
+O00063,2025-08-21,C0241,Furniture,Product 2,5,3553,0.1,15988.5,4136.67,East,Odisha
+O00064,2025-10-04,C0103,Electronics,Product 2,2,429,0.0,858.0,246.59,North,Punjab
+O00065,2025-11-15,C0239,Electronics,Product 45,8,1037,0.2,6636.8,1904.36,South,Karnataka
+O00066,2025-05-12,C0056,Office Supplies,Product 38,10,1038,0.05,9861.0,2871.33,East,West Bengal
+O00067,2025-01-14,C0125,Furniture,Product 7,4,722,0.2,2310.4,514.42,East,Odisha
+O00068,2025-12-23,C0190,Office Supplies,Product 5,1,2944,0.2,2355.2,369.99,East,West Bengal
+O00069,2025-09-17,C0236,Furniture,Product 46,8,964,0.15,6555.2,1902.3,East,West Bengal
+O00070,2025-03-20,C0276,Office Supplies,Product 50,9,2312,0.2,16646.4,4195.72,West,Maharashtra
+O00071,2025-09-05,C0045,Office Supplies,Product 18,10,2298,0.1,20682.0,5437.88,West,Gujarat
+O00072,2025-08-19,C0167,Office Supplies,Product 12,10,3204,0.1,28836.0,1648.7,South,Tamil Nadu
+O00073,2025-09-07,C0142,Furniture,Product 36,6,2390,0.2,11472.0,2584.59,South,Tamil Nadu
+O00074,2025-01-06,C0244,Electronics,Product 42,7,4102,0.2,22971.2,5502.55,South,Karnataka
+O00075,2025-12-31,C0125,Electronics,Product 20,2,2510,0.05,4769.0,720.6,West,Gujarat
+O00076,2025-12-06,C0282,Office Supplies,Product 22,9,2916,0.15,22307.4,6673.43,East,Odisha
+O00077,2025-06-30,C0162,Furniture,Product 8,5,1988,0.0,9940.0,2289.39,West,Gujarat
+O00078,2025-10-02,C0269,Electronics,Product 39,8,2365,0.2,15136.0,4452.28,South,Karnataka
+O00079,2025-05-25,C0274,Furniture,Product 9,4,3056,0.05,11612.8,1458.18,North,Delhi
+O00080,2025-05-21,C0007,Office Supplies,Product 37,5,1134,0.15,4819.5,364.58,North,Delhi
+O00081,2025-05-26,C0245,Furniture,Product 8,6,1610,0.0,9660.0,1092.74,West,Gujarat
+O00082,2025-02-03,C0289,Electronics,Product 20,10,539,0.05,5120.5,447.02,West,Gujarat
+O00083,2025-02-13,C0268,Office Supplies,Product 25,7,4983,0.2,27904.8,2969.68,South,Karnataka
+O00084,2025-08-19,C0051,Office Supplies,Product 49,7,2601,0.2,14565.6,2989.69,West,Gujarat
+O00085,2025-04-17,C0039,Office Supplies,Product 11,2,1386,0.05,2633.4,246.1,South,Tamil Nadu
+O00086,2025-01-02,C0148,Office Supplies,Product 46,10,3949,0.1,35541.0,2067.06,West,Gujarat
+O00087,2025-05-25,C0102,Office Supplies,Product 28,4,2267,0.2,7254.4,1561.84,West,Maharashtra
+O00088,2025-02-28,C0158,Furniture,Product 39,3,684,0.0,2052.0,187.72,South,Karnataka
+O00089,2025-10-19,C0257,Electronics,Product 35,8,2591,0.15,17618.8,5033.15,East,Odisha
+O00090,2025-09-10,C0014,Office Supplies,Product 6,1,3639,0.1,3275.1,658.06,West,Maharashtra
+O00091,2025-04-28,C0227,Office Supplies,Product 18,1,1535,0.15,1304.75,234.52,North,Punjab
+O00092,2025-04-03,C0054,Electronics,Product 11,8,2950,0.15,20060.0,2674.54,West,Gujarat
+O00093,2025-06-18,C0162,Furniture,Product 17,7,4606,0.0,32242.0,5278.22,West,Gujarat
+O00094,2025-06-15,C0097,Office Supplies,Product 34,1,4544,0.15,3862.4,592.15,North,Punjab
+O00095,2025-07-05,C0148,Electronics,Product 29,4,2287,0.2,7318.4,605.62,West,Gujarat
+O00096,2025-12-24,C0008,Electronics,Product 36,10,2060,0.05,19570.0,2498.85,West,Maharashtra
+O00097,2025-07-28,C0150,Electronics,Product 33,8,1062,0.05,8071.2,1409.18,North,Delhi
+O00098,2025-12-28,C0197,Furniture,Product 13,8,2096,0.15,14252.8,2676.91,East,Odisha
+O00099,2025-11-03,C0002,Furniture,Product 19,7,2884,0.2,16150.4,1886.26,South,Karnataka
+O00100,2025-06-02,C0279,Furniture,Product 25,9,4067,0.1,32942.7,4385.0,West,Maharashtra
+O00101,2025-08-22,C0211,Office Supplies,Product 3,4,4784,0.15,16265.6,1763.04,East,West Bengal
+O00102,2025-06-12,C0170,Furniture,Product 7,3,4157,0.0,12471.0,1017.15,West,Gujarat
+O00103,2025-08-14,C0136,Electronics,Product 22,3,3458,0.05,9855.3,677.13,North,Punjab
+O00104,2025-11-16,C0250,Furniture,Product 35,9,3213,0.1,26025.3,5379.42,West,Maharashtra
+O00105,2025-01-19,C0051,Office Supplies,Product 49,5,1963,0.0,9815.0,1555.61,North,Delhi
+O00106,2025-11-21,C0029,Electronics,Product 19,5,337,0.0,1685.0,220.89,North,Punjab
+O00107,2025-07-03,C0093,Electronics,Product 11,4,4451,0.15,15133.4,2897.77,East,Odisha
+O00108,2025-03-31,C0237,Office Supplies,Product 41,4,4176,0.2,13363.2,1146.29,North,Punjab
+O00109,2025-05-11,C0081,Office Supplies,Product 5,1,3911,0.1,3519.9,772.28,West,Gujarat
+O00110,2025-08-15,C0102,Office Supplies,Product 25,7,2148,0.15,12780.6,3339.9,East,Odisha
+O00111,2025-09-05,C0152,Furniture,Product 2,10,3040,0.2,24320.0,3014.9,North,Delhi
+O00112,2025-12-04,C0147,Electronics,Product 50,10,501,0.2,4008.0,947.06,West,Gujarat
+O00113,2025-04-28,C0021,Office Supplies,Product 20,4,2153,0.05,8181.4,1694.06,East,West Bengal
+O00114,2025-08-14,C0213,Office Supplies,Product 12,3,838,0.1,2262.6,297.94,North,Punjab
+O00115,2025-04-13,C0247,Office Supplies,Product 19,9,2332,0.05,19938.6,2277.84,South,Tamil Nadu
+O00116,2025-06-23,C0286,Electronics,Product 24,3,1948,0.15,4967.4,1449.57,North,Punjab
+O00117,2025-02-16,C0135,Furniture,Product 38,9,1112,0.15,8506.8,1209.21,West,Maharashtra
+O00118,2025-07-15,C0288,Office Supplies,Product 21,4,3962,0.0,15848.0,3247.04,East,West Bengal
+O00119,2025-11-09,C0024,Office Supplies,Product 3,8,2575,0.15,17510.0,1386.25,South,Karnataka
+O00120,2025-06-05,C0190,Electronics,Product 43,4,4503,0.05,17111.4,2518.14,West,Maharashtra
+O00121,2025-12-23,C0144,Furniture,Product 3,2,4108,0.2,6572.8,999.26,West,Maharashtra
+O00122,2025-12-20,C0189,Furniture,Product 35,8,2034,0.1,14644.8,1096.0,East,West Bengal
+O00123,2025-11-27,C0233,Furniture,Product 6,5,1654,0.0,8270.0,2375.58,East,West Bengal
+O00124,2025-12-06,C0106,Electronics,Product 5,6,2095,0.05,11941.5,2946.5,South,Karnataka
+O00125,2025-10-11,C0075,Electronics,Product 9,6,1308,0.2,6278.4,318.37,South,Karnataka
+O00126,2025-10-04,C0122,Electronics,Product 38,1,1179,0.0,1179.0,164.54,East,West Bengal
+O00127,2025-06-15,C0033,Furniture,Product 31,1,1138,0.15,967.3,175.59,North,Delhi
+O00128,2025-08-18,C0267,Furniture,Product 20,9,1914,0.2,13780.8,838.44,East,West Bengal
+O00129,2025-08-23,C0228,Furniture,Product 5,7,3592,0.0,25144.0,4339.03,North,Delhi
+O00130,2025-02-11,C0281,Electronics,Product 46,3,2352,0.2,5644.8,1175.64,East,West Bengal
+O00131,2025-06-16,C0059,Furniture,Product 42,9,3624,0.0,32616.0,8097.71,West,Gujarat
+O00132,2025-11-30,C0205,Furniture,Product 27,4,3489,0.1,12560.4,3226.2,South,Tamil Nadu
+O00133,2025-02-18,C0243,Furniture,Product 5,5,3166,0.05,15038.5,3334.11,East,Odisha
+O00134,2025-02-16,C0288,Furniture,Product 36,2,3152,0.05,5988.8,1132.44,North,Delhi
+O00135,2025-06-18,C0181,Furniture,Product 7,7,521,0.1,3282.3,656.8,North,Punjab
+O00136,2025-10-23,C0285,Office Supplies,Product 24,8,1937,0.0,15496.0,2131.14,South,Karnataka
+O00137,2025-02-28,C0137,Furniture,Product 2,9,4660,0.0,41940.0,8482.31,East,West Bengal
+O00138,2025-04-03,C0290,Furniture,Product 43,6,150,0.05,855.0,228.68,East,Odisha
+O00139,2025-07-25,C0215,Office Supplies,Product 30,1,851,0.2,680.8,70.66,North,Delhi
+O00140,2025-06-24,C0027,Furniture,Product 10,6,4749,0.2,22795.2,1623.91,South,Tamil Nadu
+O00141,2025-03-22,C0213,Furniture,Product 18,8,3573,0.15,24296.4,4902.26,North,Delhi
+O00142,2025-04-21,C0158,Furniture,Product 3,2,2420,0.2,3872.0,664.66,North,Punjab
+O00143,2025-04-23,C0131,Electronics,Product 19,4,2569,0.05,9762.2,2360.86,West,Maharashtra
+O00144,2025-06-17,C0118,Furniture,Product 33,7,1539,0.05,10234.35,1484.51,North,Delhi
+O00145,2025-10-14,C0040,Furniture,Product 21,1,3673,0.0,3673.0,605.82,East,West Bengal
+O00146,2025-10-22,C0167,Office Supplies,Product 11,7,2471,0.0,17297.0,2616.31,West,Gujarat
+O00147,2025-11-13,C0206,Electronics,Product 34,7,967,0.05,6430.55,1021.94,West,Gujarat
+O00148,2025-02-10,C0040,Office Supplies,Product 33,6,1915,0.1,10341.0,2531.26,West,Gujarat
+O00149,2025-11-21,C0132,Furniture,Product 13,6,1309,0.05,7461.3,564.83,North,Delhi
+O00150,2025-03-30,C0230,Electronics,Product 44,8,3900,0.2,24960.0,5989.63,South,Karnataka
+O00151,2025-10-17,C0156,Electronics,Product 18,8,659,0.15,4481.2,719.47,East,Odisha
+O00152,2025-10-30,C0030,Office Supplies,Product 24,2,2642,0.15,4491.4,732.0,North,Punjab
+O00153,2025-05-27,C0284,Office Supplies,Product 48,10,4253,0.15,36150.5,5989.34,North,Delhi
+O00154,2025-01-22,C0032,Furniture,Product 29,10,3996,0.2,31968.0,2804.08,West,Maharashtra
+O00155,2025-02-22,C0225,Office Supplies,Product 34,3,420,0.05,1197.0,271.61,East,West Bengal
+O00156,2025-09-25,C0027,Furniture,Product 41,5,3273,0.15,13910.25,3388.76,South,Tamil Nadu
+O00157,2025-11-28,C0077,Furniture,Product 22,2,4670,0.15,7939.0,960.91,East,West Bengal
+O00158,2025-02-11,C0044,Furniture,Product 20,7,1156,0.2,6473.6,1470.86,South,Tamil Nadu
+O00159,2025-10-14,C0010,Electronics,Product 24,9,865,0.15,6617.25,1172.06,West,Gujarat
+O00160,2025-06-08,C0080,Furniture,Product 5,8,1672,0.05,12707.2,3812.09,South,Karnataka
+O00161,2025-06-01,C0084,Office Supplies,Product 12,6,1173,0.2,5630.4,811.79,North,Delhi
+O00162,2025-12-21,C0146,Electronics,Product 49,7,3084,0.05,20508.6,5996.66,South,Tamil Nadu
+O00163,2025-08-18,C0293,Furniture,Product 29,8,1689,0.1,12160.8,2670.23,South,Karnataka
+O00164,2025-08-25,C0071,Office Supplies,Product 17,9,3529,0.05,30172.95,7670.65,East,Odisha
+O00165,2025-01-27,C0083,Office Supplies,Product 18,2,4326,0.0,8652.0,1049.19,West,Gujarat
+O00166,2025-08-19,C0213,Electronics,Product 4,4,3795,0.1,13662.0,3861.13,South,Tamil Nadu
+O00167,2025-07-22,C0051,Furniture,Product 46,2,3171,0.05,6024.9,343.7,East,West Bengal
+O00168,2025-11-29,C0072,Electronics,Product 49,1,2450,0.15,2082.5,466.52,East,West Bengal
+O00169,2025-12-28,C0077,Office Supplies,Product 36,1,749,0.0,749.0,85.37,West,Gujarat
+O00170,2025-11-08,C0215,Furniture,Product 41,4,2567,0.0,10268.0,635.97,West,Maharashtra
+O00171,2025-11-15,C0264,Electronics,Product 37,8,4988,0.2,31923.2,1727.33,West,Maharashtra
+O00172,2025-05-04,C0096,Furniture,Product 43,1,2990,0.05,2840.5,547.27,South,Tamil Nadu
+O00173,2025-12-09,C0260,Electronics,Product 36,9,4557,0.2,32810.4,8091.15,North,Punjab
+O00174,2025-01-11,C0183,Electronics,Product 5,7,3158,0.1,19895.4,4711.81,West,Gujarat
+O00175,2025-06-26,C0174,Office Supplies,Product 42,6,1192,0.0,7152.0,987.51,South,Karnataka
+O00176,2025-03-31,C0235,Office Supplies,Product 3,3,1204,0.0,3612.0,827.19,West,Gujarat
+O00177,2025-05-31,C0279,Electronics,Product 31,1,2685,0.1,2416.5,432.18,South,Karnataka
+O00178,2025-05-10,C0189,Furniture,Product 28,6,491,0.1,2651.4,313.67,North,Delhi
+O00179,2025-07-24,C0266,Furniture,Product 18,3,4164,0.15,10618.2,1506.05,West,Gujarat
+O00180,2025-02-12,C0053,Furniture,Product 6,10,1578,0.2,12624.0,1558.33,West,Maharashtra
+O00181,2025-06-17,C0180,Furniture,Product 29,10,3590,0.05,34105.0,7586.36,East,Odisha
+O00182,2025-01-22,C0082,Furniture,Product 2,1,714,0.15,606.9,85.47,East,Odisha
+O00183,2025-03-15,C0291,Electronics,Product 3,2,2033,0.1,3659.4,514.28,West,Maharashtra
+O00184,2025-11-06,C0272,Furniture,Product 24,6,3736,0.0,22416.0,4337.06,South,Tamil Nadu
+O00185,2025-07-23,C0199,Electronics,Product 36,2,312,0.05,592.8,103.6,East,Odisha
+O00186,2025-03-02,C0252,Office Supplies,Product 13,8,1857,0.2,11884.8,1442.75,East,Odisha
+O00187,2025-03-04,C0164,Furniture,Product 43,3,3746,0.0,11238.0,2839.04,South,Karnataka
+O00188,2025-06-27,C0063,Furniture,Product 13,3,1526,0.1,4120.2,730.05,North,Punjab
+O00189,2025-03-13,C0283,Electronics,Product 9,6,4638,0.2,22262.4,3166.33,South,Tamil Nadu
+O00190,2025-11-10,C0210,Furniture,Product 37,7,4021,0.2,22517.6,3438.41,North,Delhi
+O00191,2025-02-07,C0177,Office Supplies,Product 9,2,3786,0.15,6436.2,1416.14,South,Tamil Nadu
+O00192,2025-10-10,C0156,Furniture,Product 11,9,553,0.0,4977.0,893.5,South,Karnataka
+O00193,2025-03-24,C0283,Furniture,Product 18,9,2426,0.0,21834.0,2459.63,East,West Bengal
+O00194,2025-03-06,C0173,Office Supplies,Product 37,3,4948,0.2,11875.2,1051.53,East,West Bengal
+O00195,2025-01-22,C0214,Electronics,Product 40,10,2268,0.05,21546.0,5208.52,North,Delhi
+O00196,2025-11-24,C0208,Office Supplies,Product 20,9,2472,0.1,20023.2,3418.69,North,Punjab
+O00197,2025-08-21,C0175,Electronics,Product 39,8,3504,0.15,23827.2,3957.95,North,Delhi
+O00198,2025-03-15,C0264,Office Supplies,Product 36,6,3366,0.05,19186.2,4607.88,East,Odisha
+O00199,2025-02-24,C0050,Furniture,Product 4,2,2291,0.15,3894.7,436.13,East,West Bengal
+O00200,2025-05-29,C0098,Electronics,Product 49,3,2782,0.2,6676.8,1537.55,West,Gujarat
+O00201,2025-03-23,C0202,Furniture,Product 33,5,4174,0.0,20870.0,1513.33,West,Gujarat
+O00202,2025-08-23,C0241,Office Supplies,Product 19,6,498,0.0,2988.0,359.57,South,Karnataka
+O00203,2025-10-02,C0188,Furniture,Product 3,3,2266,0.1,6118.2,1474.27,North,Delhi
+O00204,2025-07-25,C0231,Furniture,Product 49,9,2464,0.0,22176.0,3250.72,North,Delhi
+O00205,2025-10-09,C0174,Electronics,Product 36,2,3326,0.1,5986.8,1489.06,East,West Bengal
+O00206,2025-07-07,C0020,Office Supplies,Product 9,9,3388,0.2,24393.6,1465.17,South,Karnataka
+O00207,2025-06-20,C0164,Electronics,Product 11,10,4323,0.05,41068.5,5420.69,West,Gujarat
+O00208,2025-07-21,C0154,Office Supplies,Product 31,9,4460,0.15,34119.0,7751.32,East,Odisha
+O00209,2025-01-09,C0014,Office Supplies,Product 39,2,3512,0.2,5619.2,713.19,East,Odisha
+O00210,2025-08-31,C0195,Office Supplies,Product 10,1,4880,0.15,4148.0,384.22,East,West Bengal
+O00211,2025-12-15,C0215,Office Supplies,Product 10,2,1662,0.0,3324.0,532.7,South,Karnataka
+O00212,2025-07-31,C0266,Office Supplies,Product 14,10,3963,0.0,39630.0,8973.97,South,Tamil Nadu
+O00213,2025-10-15,C0273,Office Supplies,Product 22,7,2670,0.05,17755.5,2928.16,East,Odisha
+O00214,2025-10-07,C0153,Office Supplies,Product 15,8,1675,0.05,12730.0,1524.44,East,Odisha
+O00215,2025-06-02,C0141,Office Supplies,Product 19,8,2697,0.15,18339.6,2516.21,East,West Bengal
+O00216,2025-03-04,C0041,Furniture,Product 23,3,2479,0.0,7437.0,906.63,West,Gujarat
+O00217,2025-08-15,C0140,Electronics,Product 9,4,4512,0.1,16243.2,4600.98,East,Odisha
+O00218,2025-02-25,C0212,Electronics,Product 22,9,1948,0.05,16655.4,1051.34,South,Karnataka
+O00219,2025-08-30,C0244,Electronics,Product 31,9,1393,0.15,10656.45,2272.2,North,Delhi
+O00220,2025-11-30,C0119,Furniture,Product 35,5,584,0.0,2920.0,622.18,South,Tamil Nadu
+O00221,2025-01-20,C0149,Electronics,Product 3,1,3352,0.15,2849.2,275.17,South,Tamil Nadu
+O00222,2025-01-05,C0069,Furniture,Product 33,5,3822,0.2,15288.0,2768.35,East,West Bengal
+O00223,2025-08-28,C0096,Electronics,Product 1,6,1431,0.15,7298.1,1547.72,East,West Bengal
+O00224,2025-06-22,C0045,Electronics,Product 26,10,3421,0.15,29078.5,5199.82,East,West Bengal
+O00225,2025-12-09,C0197,Electronics,Product 16,8,2750,0.05,20900.0,1080.69,North,Delhi
+O00226,2025-08-17,C0185,Furniture,Product 45,10,4793,0.0,47930.0,5530.56,East,Odisha
+O00227,2025-05-01,C0160,Furniture,Product 45,5,1408,0.15,5984.0,1325.57,North,Delhi
+O00228,2025-03-02,C0233,Office Supplies,Product 48,4,1895,0.05,7201.0,1220.9,East,Odisha
+O00229,2025-11-07,C0112,Office Supplies,Product 49,9,3957,0.2,28490.4,7136.81,East,Odisha
+O00230,2025-05-07,C0281,Office Supplies,Product 33,6,739,0.2,3547.2,276.87,North,Punjab
+O00231,2025-04-14,C0299,Furniture,Product 32,9,3719,0.0,33471.0,7366.09,South,Karnataka
+O00232,2025-02-16,C0030,Furniture,Product 36,3,4304,0.15,10975.2,1802.12,West,Maharashtra
+O00233,2025-08-25,C0024,Furniture,Product 28,5,124,0.05,589.0,114.61,East,West Bengal
+O00234,2025-06-26,C0070,Electronics,Product 50,8,359,0.1,2584.8,393.45,North,Delhi
+O00235,2025-11-25,C0277,Furniture,Product 9,8,3192,0.15,21705.6,1520.75,West,Gujarat
+O00236,2025-12-01,C0115,Electronics,Product 1,9,3319,0.2,23896.8,1955.64,East,West Bengal
+O00237,2025-01-12,C0118,Office Supplies,Product 16,9,3574,0.2,25732.8,3726.6,East,Odisha
+O00238,2025-08-24,C0215,Furniture,Product 40,4,1024,0.0,4096.0,1033.71,East,West Bengal
+O00239,2025-01-09,C0025,Electronics,Product 16,2,4965,0.0,9930.0,1604.79,South,Karnataka
+O00240,2025-01-23,C0149,Electronics,Product 15,9,1879,0.0,16911.0,1438.01,West,Gujarat
+O00241,2025-10-22,C0154,Electronics,Product 18,5,1273,0.2,5092.0,535.99,East,Odisha
+O00242,2025-02-01,C0196,Office Supplies,Product 34,8,484,0.1,3484.8,994.55,South,Tamil Nadu
+O00243,2025-06-13,C0243,Electronics,Product 16,5,3183,0.05,15119.25,3607.51,West,Gujarat
+O00244,2025-04-26,C0286,Furniture,Product 34,1,4707,0.15,4000.95,1168.06,East,West Bengal
+O00245,2025-03-10,C0190,Furniture,Product 6,4,2805,0.0,11220.0,3147.84,West,Maharashtra
+O00246,2025-10-02,C0287,Furniture,Product 14,7,423,0.0,2961.0,287.34,South,Karnataka
+O00247,2025-09-03,C0061,Furniture,Product 48,1,1835,0.05,1743.25,506.45,South,Tamil Nadu
+O00248,2025-09-03,C0195,Furniture,Product 30,4,4622,0.1,16639.2,4057.94,South,Karnataka
+O00249,2025-10-01,C0241,Furniture,Product 49,6,4300,0.15,21930.0,3651.37,East,Odisha
+O00250,2025-06-13,C0075,Furniture,Product 2,7,474,0.2,2654.4,706.13,South,Tamil Nadu
+O00251,2025-05-14,C0126,Electronics,Product 32,4,2802,0.05,10647.6,1543.48,West,Gujarat
+O00252,2025-10-09,C0181,Furniture,Product 11,8,3875,0.05,29450.0,6867.54,East,Odisha
+O00253,2025-03-13,C0039,Office Supplies,Product 43,1,4392,0.0,4392.0,1140.9,West,Maharashtra
+O00254,2025-01-25,C0259,Electronics,Product 30,4,656,0.05,2492.8,130.34,North,Punjab
+O00255,2025-07-11,C0211,Office Supplies,Product 1,8,228,0.0,1824.0,333.89,North,Punjab
+O00256,2025-01-09,C0050,Electronics,Product 34,9,3627,0.05,31010.85,2380.21,East,Odisha
+O00257,2025-03-18,C0204,Office Supplies,Product 6,9,2167,0.1,17552.7,2050.7,South,Karnataka
+O00258,2025-07-11,C0042,Office Supplies,Product 42,4,1950,0.1,7020.0,1551.49,West,Gujarat
+O00259,2025-11-29,C0005,Furniture,Product 45,7,3189,0.2,17858.4,3018.09,North,Delhi
+O00260,2025-03-29,C0022,Furniture,Product 15,6,4735,0.0,28410.0,7775.75,North,Punjab
+O00261,2025-04-19,C0017,Electronics,Product 12,2,2396,0.2,3833.6,731.75,West,Gujarat
+O00262,2025-06-11,C0289,Office Supplies,Product 16,3,3362,0.0,10086.0,1258.93,North,Delhi
+O00263,2025-10-18,C0178,Furniture,Product 4,3,742,0.2,1780.8,420.92,West,Gujarat
+O00264,2025-02-20,C0168,Electronics,Product 2,6,4979,0.15,25392.9,7420.57,West,Maharashtra
+O00265,2025-11-21,C0222,Furniture,Product 12,4,3014,0.2,9644.8,2751.52,East,Odisha
+O00266,2025-12-15,C0079,Office Supplies,Product 25,5,2118,0.0,10590.0,746.7,West,Maharashtra
+O00267,2025-12-31,C0158,Furniture,Product 29,6,972,0.0,5832.0,299.17,South,Tamil Nadu
+O00268,2025-07-04,C0285,Electronics,Product 33,2,1635,0.15,2779.5,450.87,East,West Bengal
+O00269,2025-07-28,C0167,Electronics,Product 25,6,4640,0.0,27840.0,5546.59,North,Delhi
+O00270,2025-01-07,C0087,Furniture,Product 44,2,4683,0.05,8897.7,1717.17,East,Odisha
+O00271,2025-07-14,C0086,Furniture,Product 28,5,2298,0.15,9766.5,844.64,South,Karnataka
+O00272,2025-05-22,C0254,Furniture,Product 39,2,3058,0.1,5504.4,1574.56,West,Gujarat
+O00273,2025-11-12,C0171,Electronics,Product 40,3,2595,0.0,7785.0,2235.9,South,Tamil Nadu
+O00274,2025-07-14,C0103,Furniture,Product 31,7,4969,0.05,33043.85,4134.08,East,Odisha
+O00275,2025-06-10,C0167,Furniture,Product 25,5,4122,0.2,16488.0,4047.7,South,Tamil Nadu
+O00276,2025-05-24,C0093,Electronics,Product 44,10,1736,0.2,13888.0,4156.9,West,Gujarat
+O00277,2025-10-09,C0036,Office Supplies,Product 27,4,3691,0.1,13287.6,3425.82,North,Punjab
+O00278,2025-12-11,C0217,Office Supplies,Product 25,5,2082,0.1,9369.0,2011.2,West,Maharashtra
+O00279,2025-02-07,C0215,Office Supplies,Product 35,7,4477,0.2,25071.2,7041.85,West,Gujarat
+O00280,2025-01-19,C0023,Electronics,Product 37,4,3008,0.05,11430.4,2420.39,East,West Bengal
+O00281,2025-11-27,C0262,Furniture,Product 48,2,186,0.0,372.0,42.66,West,Gujarat
+O00282,2025-09-23,C0078,Furniture,Product 23,7,3893,0.2,21800.8,4853.06,South,Tamil Nadu
+O00283,2025-01-13,C0073,Furniture,Product 23,7,803,0.0,5621.0,1449.26,West,Maharashtra
+O00284,2025-06-09,C0225,Electronics,Product 47,9,4056,0.1,32853.6,5553.59,East,Odisha
+O00285,2025-12-23,C0176,Electronics,Product 42,5,466,0.0,2330.0,129.66,West,Gujarat
+O00286,2025-02-25,C0219,Office Supplies,Product 30,3,4621,0.05,13169.85,1748.26,South,Karnataka
+O00287,2025-04-29,C0102,Electronics,Product 29,7,3340,0.0,23380.0,5479.04,West,Maharashtra
+O00288,2025-10-31,C0033,Electronics,Product 37,4,1785,0.1,6426.0,1529.91,West,Gujarat
+O00289,2025-02-22,C0251,Furniture,Product 34,4,3848,0.0,15392.0,1779.14,South,Tamil Nadu
+O00290,2025-11-24,C0235,Office Supplies,Product 40,7,4908,0.0,34356.0,4706.12,East,Odisha
+O00291,2025-03-30,C0060,Office Supplies,Product 12,3,2665,0.0,7995.0,876.6,East,West Bengal
+O00292,2025-07-11,C0096,Furniture,Product 32,10,1229,0.2,9832.0,1434.76,South,Tamil Nadu
+O00293,2025-11-22,C0231,Furniture,Product 40,5,1249,0.05,5932.75,763.22,South,Karnataka
+O00294,2025-01-28,C0259,Furniture,Product 42,3,1698,0.15,4329.9,1259.82,East,West Bengal
+O00295,2025-09-11,C0016,Furniture,Product 49,8,4103,0.05,31182.8,2203.62,West,Gujarat
+O00296,2025-04-23,C0235,Furniture,Product 37,4,4504,0.1,16214.4,1492.57,East,West Bengal
+O00297,2025-09-11,C0022,Furniture,Product 49,9,3105,0.2,22356.0,5715.37,North,Delhi
+O00298,2025-08-14,C0179,Electronics,Product 6,4,2538,0.0,10152.0,1649.02,South,Tamil Nadu
+O00299,2025-08-13,C0085,Electronics,Product 40,10,2972,0.2,23776.0,4949.99,North,Delhi
+O00300,2025-03-13,C0276,Electronics,Product 11,10,2973,0.2,23784.0,2860.53,South,Karnataka
+O00301,2025-06-15,C0211,Office Supplies,Product 4,5,4314,0.0,21570.0,1809.66,East,Odisha
+O00302,2025-05-22,C0202,Electronics,Product 32,3,2738,0.05,7803.3,1875.67,South,Karnataka
+O00303,2025-03-14,C0143,Furniture,Product 45,8,718,0.0,5744.0,865.69,East,Odisha
+O00304,2025-07-08,C0235,Furniture,Product 41,10,120,0.0,1200.0,279.28,West,Gujarat
+O00305,2025-12-07,C0254,Office Supplies,Product 18,7,1884,0.15,11209.8,2872.08,East,West Bengal
+O00306,2025-06-15,C0176,Office Supplies,Product 44,10,1169,0.2,9352.0,2460.56,East,Odisha
+O00307,2025-01-25,C0081,Office Supplies,Product 29,8,233,0.0,1864.0,526.32,North,Delhi
+O00308,2025-08-22,C0141,Electronics,Product 6,3,2572,0.05,7330.2,1968.93,North,Punjab
+O00309,2025-12-02,C0157,Electronics,Product 47,6,1455,0.0,8730.0,1301.52,East,Odisha
+O00310,2025-12-25,C0040,Office Supplies,Product 9,2,879,0.0,1758.0,181.7,South,Tamil Nadu
+O00311,2025-10-31,C0217,Electronics,Product 45,1,2914,0.0,2914.0,865.57,South,Tamil Nadu
+O00312,2025-03-09,C0189,Electronics,Product 20,7,831,0.0,5817.0,440.93,West,Maharashtra
+O00313,2025-03-12,C0085,Office Supplies,Product 29,3,660,0.2,1584.0,302.26,West,Maharashtra
+O00314,2025-06-29,C0052,Furniture,Product 9,10,3724,0.05,35378.0,2535.61,South,Karnataka
+O00315,2025-03-05,C0044,Furniture,Product 16,6,1245,0.05,7096.5,846.2,West,Gujarat
+O00316,2025-10-11,C0097,Office Supplies,Product 48,5,1783,0.2,7132.0,1438.75,East,West Bengal
+O00317,2025-07-20,C0037,Electronics,Product 34,8,3261,0.0,26088.0,2876.74,East,West Bengal
+O00318,2025-01-07,C0089,Electronics,Product 49,7,4756,0.15,28298.2,4000.04,East,Odisha
+O00319,2025-08-30,C0031,Office Supplies,Product 26,2,212,0.1,381.6,39.66,North,Delhi
+O00320,2025-09-17,C0079,Furniture,Product 18,7,775,0.2,4340.0,800.36,East,Odisha
+O00321,2025-02-12,C0034,Office Supplies,Product 20,4,1372,0.2,4390.4,578.16,East,West Bengal
+O00322,2025-12-24,C0029,Electronics,Product 20,4,806,0.15,2740.4,216.48,West,Maharashtra
+O00323,2025-12-08,C0178,Electronics,Product 34,3,192,0.05,547.2,95.27,South,Karnataka
+O00324,2025-09-22,C0016,Furniture,Product 22,3,2301,0.0,6903.0,1676.45,East,West Bengal
+O00325,2025-08-08,C0185,Furniture,Product 4,10,731,0.15,6213.5,1017.77,East,West Bengal
+O00326,2025-09-13,C0060,Electronics,Product 15,5,942,0.2,3768.0,823.42,South,Tamil Nadu
+O00327,2025-09-18,C0077,Electronics,Product 12,4,476,0.15,1618.4,228.18,North,Delhi
+O00328,2025-01-19,C0040,Furniture,Product 37,4,3509,0.1,12632.4,1488.28,West,Maharashtra
+O00329,2025-07-10,C0036,Electronics,Product 30,4,4325,0.0,17300.0,4991.39,North,Delhi
+O00330,2025-05-25,C0150,Electronics,Product 37,9,3841,0.0,34569.0,4916.74,East,Odisha
+O00331,2025-06-05,C0280,Furniture,Product 49,10,4141,0.05,39339.5,9170.66,South,Tamil Nadu
+O00332,2025-05-06,C0005,Furniture,Product 22,1,2008,0.2,1606.4,219.44,South,Karnataka
+O00333,2025-01-01,C0031,Electronics,Product 10,4,4440,0.05,16872.0,2614.38,West,Gujarat
+O00334,2025-12-31,C0191,Electronics,Product 30,4,4357,0.15,14813.8,3336.24,East,West Bengal
+O00335,2025-02-13,C0223,Office Supplies,Product 43,7,713,0.2,3992.8,766.44,North,Delhi
+O00336,2025-03-08,C0140,Furniture,Product 15,6,3319,0.1,17922.6,2321.24,South,Tamil Nadu
+O00337,2025-02-08,C0239,Office Supplies,Product 21,2,1373,0.0,2746.0,250.14,South,Karnataka
+O00338,2025-07-28,C0062,Electronics,Product 6,8,2625,0.15,17850.0,2075.1,North,Punjab
+O00339,2025-03-22,C0183,Electronics,Product 26,6,1315,0.0,7890.0,1797.26,East,West Bengal
+O00340,2025-09-20,C0285,Furniture,Product 48,3,354,0.15,902.7,238.0,North,Punjab
+O00341,2025-10-09,C0114,Furniture,Product 9,2,1245,0.0,2490.0,131.94,South,Karnataka
+O00342,2025-04-12,C0039,Office Supplies,Product 2,2,4870,0.2,7792.0,893.78,West,Gujarat
+O00343,2025-02-03,C0237,Electronics,Product 4,2,2816,0.0,5632.0,341.72,South,Tamil Nadu
+O00344,2025-03-28,C0110,Furniture,Product 12,1,3235,0.15,2749.75,256.28,West,Gujarat
+O00345,2025-05-21,C0282,Electronics,Product 31,1,2113,0.1,1901.7,332.27,East,Odisha
+O00346,2025-02-01,C0270,Furniture,Product 16,3,3534,0.05,10071.9,2121.78,North,Punjab
+O00347,2025-11-19,C0177,Office Supplies,Product 37,6,4029,0.2,19339.2,4745.04,North,Punjab
+O00348,2025-09-15,C0016,Furniture,Product 50,3,313,0.1,845.1,168.41,East,Odisha
+O00349,2025-05-24,C0052,Office Supplies,Product 16,6,4884,0.05,27838.8,8170.55,North,Punjab
+O00350,2025-12-03,C0199,Office Supplies,Product 23,1,1897,0.2,1517.6,397.04,South,Tamil Nadu
+O00351,2025-03-30,C0181,Office Supplies,Product 37,6,3039,0.2,14587.2,832.22,South,Karnataka
+O00352,2025-10-16,C0047,Furniture,Product 4,9,2631,0.05,22495.05,3882.85,South,Karnataka
+O00353,2025-04-30,C0104,Office Supplies,Product 9,8,105,0.1,756.0,211.28,South,Karnataka
+O00354,2025-06-24,C0073,Electronics,Product 50,1,1310,0.2,1048.0,237.03,South,Tamil Nadu
+O00355,2025-02-26,C0166,Furniture,Product 9,7,4900,0.0,34300.0,4601.01,East,West Bengal
+O00356,2025-03-22,C0183,Office Supplies,Product 15,6,1527,0.2,7329.6,1637.36,West,Gujarat
+O00357,2025-12-07,C0294,Furniture,Product 26,5,1143,0.05,5429.25,1260.71,South,Tamil Nadu
+O00358,2025-10-18,C0255,Office Supplies,Product 10,6,1909,0.2,9163.2,696.66,North,Delhi
+O00359,2025-06-19,C0172,Furniture,Product 29,6,1475,0.0,8850.0,2260.43,North,Delhi
+O00360,2025-01-06,C0001,Electronics,Product 4,2,2971,0.1,5347.8,1319.6,East,West Bengal
+O00361,2025-07-17,C0193,Electronics,Product 7,7,4139,0.15,24627.05,3393.8,West,Gujarat
+O00362,2025-09-03,C0134,Furniture,Product 7,2,373,0.1,671.4,36.94,South,Karnataka
+O00363,2025-02-07,C0048,Furniture,Product 22,3,714,0.2,1713.6,489.16,East,West Bengal
+O00364,2025-11-01,C0170,Furniture,Product 14,3,3656,0.05,10419.6,660.49,West,Maharashtra
+O00365,2025-04-08,C0202,Office Supplies,Product 37,5,2536,0.05,12046.0,891.15,West,Gujarat
+O00366,2025-10-09,C0246,Electronics,Product 13,6,131,0.15,668.1,48.04,West,Maharashtra
+O00367,2025-02-19,C0158,Electronics,Product 26,5,771,0.15,3276.75,855.04,North,Delhi
+O00368,2025-08-30,C0196,Electronics,Product 24,9,3274,0.05,27992.7,3996.1,West,Gujarat
+O00369,2025-04-06,C0138,Furniture,Product 37,8,3909,0.1,28144.8,2999.13,West,Maharashtra
+O00370,2025-02-01,C0117,Electronics,Product 36,6,4535,0.15,23128.5,6769.17,South,Karnataka
+O00371,2025-02-01,C0041,Office Supplies,Product 26,8,4791,0.05,36411.6,6155.95,West,Gujarat
+O00372,2025-01-18,C0065,Furniture,Product 3,3,1469,0.05,4186.65,1055.52,South,Karnataka
+O00373,2025-08-05,C0035,Electronics,Product 6,3,4974,0.1,13429.8,1745.03,North,Punjab
+O00374,2025-07-18,C0268,Furniture,Product 27,9,3853,0.0,34677.0,8552.65,West,Gujarat
+O00375,2025-02-27,C0052,Electronics,Product 7,10,4916,0.2,39328.0,9422.77,West,Maharashtra
+O00376,2025-10-16,C0249,Office Supplies,Product 37,6,3466,0.1,18716.4,2728.12,North,Punjab
+O00377,2025-11-08,C0206,Electronics,Product 3,5,3401,0.05,16154.75,3304.63,West,Maharashtra
+O00378,2025-07-22,C0156,Electronics,Product 20,8,2300,0.1,16560.0,911.76,East,West Bengal
+O00379,2025-05-24,C0165,Electronics,Product 18,3,2561,0.15,6530.55,1590.24,West,Maharashtra
+O00380,2025-08-02,C0192,Furniture,Product 4,4,3435,0.15,11679.0,2801.48,North,Delhi
+O00381,2025-09-21,C0269,Furniture,Product 37,9,3404,0.05,29104.2,7134.29,South,Karnataka
+O00382,2025-01-15,C0185,Electronics,Product 46,1,2143,0.0,2143.0,351.69,South,Karnataka
+O00383,2025-04-12,C0124,Furniture,Product 24,9,3351,0.0,30159.0,6643.83,East,Odisha
+O00384,2025-09-08,C0133,Furniture,Product 48,10,4616,0.1,41544.0,5652.57,West,Maharashtra
+O00385,2025-12-19,C0110,Electronics,Product 15,7,506,0.05,3364.9,886.5,North,Punjab
+O00386,2025-11-28,C0005,Furniture,Product 31,7,4304,0.0,30128.0,8018.79,South,Karnataka
+O00387,2025-03-09,C0193,Electronics,Product 23,5,2602,0.1,11709.0,1826.04,South,Karnataka
+O00388,2025-08-24,C0053,Furniture,Product 1,5,4365,0.2,17460.0,2606.57,East,West Bengal
+O00389,2025-09-19,C0142,Furniture,Product 41,2,4046,0.0,8092.0,1084.9,East,Odisha
+O00390,2025-06-16,C0124,Office Supplies,Product 4,5,1643,0.05,7804.25,1399.48,East,Odisha
+O00391,2025-11-04,C0133,Office Supplies,Product 27,3,308,0.15,785.4,235.12,West,Gujarat
+O00392,2025-07-27,C0114,Office Supplies,Product 44,10,1655,0.1,14895.0,3450.24,West,Maharashtra
+O00393,2025-10-01,C0050,Office Supplies,Product 31,5,1492,0.2,5968.0,568.65,West,Gujarat
+O00394,2025-03-07,C0158,Office Supplies,Product 27,6,831,0.05,4736.7,657.55,East,West Bengal
+O00395,2025-06-19,C0299,Office Supplies,Product 38,5,3899,0.0,19495.0,3268.03,East,Odisha
+O00396,2025-11-14,C0212,Electronics,Product 4,9,1081,0.15,8269.65,1508.88,North,Punjab
+O00397,2025-03-19,C0093,Furniture,Product 50,7,4764,0.15,28345.8,2432.24,South,Karnataka
+O00398,2025-02-11,C0141,Office Supplies,Product 14,3,2667,0.0,8001.0,409.48,West,Gujarat
+O00399,2025-03-28,C0245,Electronics,Product 25,3,3652,0.15,9312.6,1404.79,South,Tamil Nadu
+O00400,2025-01-03,C0272,Office Supplies,Product 13,6,215,0.1,1161.0,277.73,North,Delhi
+O00401,2025-01-10,C0258,Electronics,Product 38,6,2656,0.05,15139.2,1145.69,North,Delhi
+O00402,2025-06-06,C0269,Electronics,Product 22,5,2482,0.15,10548.5,2446.81,South,Karnataka
+O00403,2025-08-11,C0207,Furniture,Product 2,6,1643,0.05,9365.1,2687.98,South,Tamil Nadu
+O00404,2025-04-27,C0188,Electronics,Product 46,1,4930,0.2,3944.0,363.82,South,Karnataka
+O00405,2025-11-30,C0025,Office Supplies,Product 43,5,4480,0.2,17920.0,1113.67,North,Punjab
+O00406,2025-02-25,C0281,Office Supplies,Product 17,2,3514,0.15,5973.8,866.58,North,Delhi
+O00407,2025-08-31,C0267,Office Supplies,Product 18,1,2566,0.15,2181.1,469.84,South,Karnataka
+O00408,2025-11-15,C0055,Electronics,Product 32,9,1064,0.1,8618.4,676.57,South,Tamil Nadu
+O00409,2025-04-12,C0021,Office Supplies,Product 36,4,3032,0.15,10308.8,1276.62,South,Tamil Nadu
+O00410,2025-09-12,C0057,Furniture,Product 37,4,122,0.0,488.0,106.34,South,Tamil Nadu
+O00411,2025-12-09,C0119,Electronics,Product 30,9,714,0.0,6426.0,1774.83,West,Maharashtra
+O00412,2025-06-01,C0185,Electronics,Product 44,2,1531,0.0,3062.0,805.5,East,Odisha
+O00413,2025-06-10,C0088,Electronics,Product 22,1,179,0.05,170.05,36.7,West,Maharashtra
+O00414,2025-07-03,C0206,Office Supplies,Product 26,2,3152,0.1,5673.6,543.06,West,Gujarat
+O00415,2025-08-22,C0031,Office Supplies,Product 11,8,3554,0.05,27010.4,2113.95,East,Odisha
+O00416,2025-02-23,C0184,Office Supplies,Product 40,8,1584,0.2,10137.6,1469.32,West,Gujarat
+O00417,2025-01-15,C0134,Furniture,Product 42,2,3469,0.15,5897.3,362.64,South,Tamil Nadu
+O00418,2025-06-10,C0049,Office Supplies,Product 28,6,4352,0.2,20889.6,4638.75,North,Delhi
+O00419,2025-12-05,C0028,Furniture,Product 1,7,1317,0.2,7375.2,2013.54,South,Tamil Nadu
+O00420,2025-11-26,C0170,Furniture,Product 18,3,713,0.15,1818.15,236.65,South,Tamil Nadu
+O00421,2025-01-26,C0294,Furniture,Product 29,4,745,0.15,2533.0,407.93,South,Tamil Nadu
+O00422,2025-02-15,C0212,Furniture,Product 3,2,4174,0.0,8348.0,631.62,West,Gujarat
+O00423,2025-10-13,C0234,Office Supplies,Product 22,10,2595,0.2,20760.0,3956.51,North,Delhi
+O00424,2025-07-06,C0187,Furniture,Product 46,6,4688,0.2,22502.4,4500.21,North,Delhi
+O00425,2025-08-20,C0150,Office Supplies,Product 36,4,117,0.1,421.2,58.46,North,Delhi
+O00426,2025-09-25,C0210,Electronics,Product 7,3,4133,0.05,11779.05,3009.07,East,West Bengal
+O00427,2025-05-11,C0098,Electronics,Product 46,7,1866,0.15,11102.7,2843.83,South,Karnataka
+O00428,2025-06-23,C0259,Electronics,Product 9,10,1109,0.15,9426.5,1549.22,North,Punjab
+O00429,2025-09-13,C0091,Office Supplies,Product 45,7,4893,0.15,29113.35,8183.55,North,Delhi
+O00430,2025-10-24,C0215,Electronics,Product 39,7,2736,0.2,15321.6,4142.16,South,Karnataka
+O00431,2025-12-21,C0071,Furniture,Product 27,6,2509,0.15,12795.9,3214.32,South,Tamil Nadu
+O00432,2025-11-05,C0149,Office Supplies,Product 44,9,1880,0.05,16074.0,1646.43,East,Odisha
+O00433,2025-06-26,C0288,Office Supplies,Product 31,9,2740,0.0,24660.0,5923.18,South,Karnataka
+O00434,2025-10-26,C0075,Furniture,Product 4,1,4382,0.0,4382.0,246.79,West,Gujarat
+O00435,2025-12-10,C0032,Furniture,Product 45,3,2447,0.1,6606.9,572.2,North,Delhi
+O00436,2025-06-01,C0288,Furniture,Product 15,8,939,0.2,6009.6,1604.62,South,Karnataka
+O00437,2025-11-28,C0161,Office Supplies,Product 36,5,484,0.15,2057.0,302.15,West,Maharashtra
+O00438,2025-01-28,C0189,Electronics,Product 49,10,3729,0.05,35425.5,9843.74,North,Punjab
+O00439,2025-10-29,C0089,Furniture,Product 48,8,1553,0.0,12424.0,1201.95,South,Karnataka
+O00440,2025-09-21,C0083,Electronics,Product 38,7,2386,0.2,13361.6,1550.75,North,Punjab
+O00441,2025-05-11,C0027,Furniture,Product 50,3,427,0.05,1216.95,343.37,North,Punjab
+O00442,2025-11-17,C0163,Office Supplies,Product 34,9,3033,0.0,27297.0,6715.28,East,Odisha
+O00443,2025-04-23,C0048,Office Supplies,Product 23,3,3507,0.2,8416.8,1550.87,South,Karnataka
+O00444,2025-04-24,C0272,Furniture,Product 31,6,2504,0.05,14272.8,4104.53,South,Tamil Nadu
+O00445,2025-10-15,C0125,Office Supplies,Product 3,6,3750,0.05,21375.0,5902.15,North,Delhi
+O00446,2025-12-16,C0013,Electronics,Product 34,7,2201,0.2,12325.6,2847.14,East,Odisha
+O00447,2025-07-11,C0050,Electronics,Product 11,5,1677,0.1,7546.5,1346.85,West,Gujarat
+O00448,2025-10-03,C0223,Electronics,Product 42,4,3575,0.0,14300.0,1449.95,North,Delhi
+O00449,2025-02-06,C0092,Furniture,Product 17,6,410,0.0,2460.0,168.05,South,Karnataka
+O00450,2025-10-13,C0222,Furniture,Product 21,7,3278,0.15,19504.1,4048.16,North,Delhi
+O00451,2025-01-09,C0038,Office Supplies,Product 23,1,618,0.2,494.4,30.35,West,Maharashtra
+O00452,2025-09-15,C0225,Office Supplies,Product 25,5,808,0.1,3636.0,877.43,North,Punjab
+O00453,2025-07-22,C0280,Electronics,Product 19,9,1901,0.05,16253.55,3847.03,North,Punjab
+O00454,2025-11-21,C0073,Office Supplies,Product 8,6,191,0.2,916.8,246.34,South,Tamil Nadu
+O00455,2025-01-22,C0177,Office Supplies,Product 14,9,797,0.1,6455.7,661.79,North,Punjab
+O00456,2025-07-31,C0291,Electronics,Product 4,4,2170,0.05,8246.0,648.59,South,Karnataka
+O00457,2025-10-09,C0298,Furniture,Product 32,2,2153,0.0,4306.0,427.82,West,Maharashtra
+O00458,2025-06-19,C0100,Office Supplies,Product 21,4,919,0.1,3308.4,677.82,East,West Bengal
+O00459,2025-09-06,C0187,Office Supplies,Product 21,5,4885,0.05,23203.75,4440.92,West,Gujarat
+O00460,2025-08-08,C0185,Furniture,Product 9,4,1914,0.15,6507.6,775.51,South,Karnataka
+O00461,2025-12-14,C0056,Furniture,Product 12,8,3038,0.1,21873.6,3756.63,East,Odisha
+O00462,2025-11-27,C0040,Electronics,Product 47,9,1709,0.1,13842.9,3230.74,North,Punjab
+O00463,2025-02-08,C0019,Office Supplies,Product 36,10,3418,0.2,27344.0,2821.63,North,Delhi
+O00464,2025-05-14,C0149,Furniture,Product 9,7,1929,0.2,10802.4,2520.27,West,Maharashtra
+O00465,2025-08-26,C0085,Furniture,Product 49,9,186,0.05,1590.3,416.65,North,Punjab
+O00466,2025-09-21,C0075,Electronics,Product 48,3,4739,0.2,11373.6,2443.66,South,Tamil Nadu
+O00467,2025-09-05,C0120,Electronics,Product 3,8,1998,0.0,15984.0,1855.57,East,West Bengal
+O00468,2025-12-09,C0166,Furniture,Product 7,8,3824,0.0,30592.0,1834.79,South,Tamil Nadu
+O00469,2025-12-27,C0194,Office Supplies,Product 24,9,4770,0.05,40783.5,5879.55,East,Odisha
+O00470,2025-10-28,C0177,Furniture,Product 32,4,4330,0.15,14722.0,2034.94,North,Punjab
+O00471,2025-09-04,C0144,Furniture,Product 14,3,1984,0.0,5952.0,1063.24,North,Delhi
+O00472,2025-03-18,C0170,Furniture,Product 47,10,1069,0.05,10155.5,1560.43,South,Karnataka
+O00473,2025-02-28,C0211,Furniture,Product 2,4,4939,0.05,18768.2,3975.38,West,Gujarat
+O00474,2025-05-05,C0021,Office Supplies,Product 37,10,1419,0.05,13480.5,2795.65,North,Delhi
+O00475,2025-03-17,C0289,Furniture,Product 41,3,4332,0.15,11046.6,2207.55,North,Delhi
+O00476,2025-01-10,C0211,Electronics,Product 39,8,3961,0.15,26934.8,2495.29,East,West Bengal
+O00477,2025-03-15,C0118,Electronics,Product 25,6,3814,0.2,18307.2,3618.4,South,Tamil Nadu
+O00478,2025-07-17,C0077,Electronics,Product 39,4,4382,0.2,14022.4,3100.24,South,Karnataka
+O00479,2025-02-19,C0061,Office Supplies,Product 6,10,419,0.2,3352.0,589.39,South,Tamil Nadu
+O00480,2025-09-04,C0023,Office Supplies,Product 45,7,4376,0.15,26037.2,3712.76,South,Karnataka
+O00481,2025-09-29,C0295,Furniture,Product 7,7,2971,0.2,16637.6,4178.62,West,Maharashtra
+O00482,2025-08-06,C0279,Furniture,Product 27,4,786,0.1,2829.6,564.71,South,Tamil Nadu
+O00483,2025-05-12,C0004,Office Supplies,Product 25,1,4834,0.2,3867.2,307.28,South,Karnataka
+O00484,2025-12-02,C0300,Furniture,Product 17,6,973,0.05,5546.1,868.06,South,Tamil Nadu
+O00485,2025-05-14,C0286,Office Supplies,Product 31,5,3355,0.05,15936.25,2443.14,West,Gujarat
+O00486,2025-04-02,C0204,Furniture,Product 48,5,4832,0.1,21744.0,5295.72,East,Odisha
+O00487,2025-03-12,C0174,Furniture,Product 36,3,921,0.05,2624.85,464.82,North,Delhi
+O00488,2025-11-11,C0223,Furniture,Product 6,1,846,0.05,803.7,134.96,North,Delhi
+O00489,2025-02-02,C0206,Furniture,Product 40,2,409,0.15,695.3,196.54,East,West Bengal
+O00490,2025-12-02,C0266,Electronics,Product 19,8,3696,0.0,29568.0,2969.42,East,West Bengal
+O00491,2025-04-10,C0001,Office Supplies,Product 11,3,395,0.1,1066.5,117.12,North,Delhi
+O00492,2025-02-14,C0008,Furniture,Product 48,7,3421,0.2,19157.6,1917.25,East,Odisha
+O00493,2025-12-27,C0142,Office Supplies,Product 15,5,4680,0.2,18720.0,2565.09,North,Delhi
+O00494,2025-11-07,C0260,Furniture,Product 7,10,138,0.1,1242.0,116.45,South,Tamil Nadu
+O00495,2025-10-14,C0295,Furniture,Product 17,2,4304,0.1,7747.2,2084.22,North,Punjab
+O00496,2025-12-22,C0235,Office Supplies,Product 44,8,2092,0.1,15062.4,4372.76,West,Gujarat
+O00497,2025-08-24,C0113,Electronics,Product 44,5,653,0.15,2775.25,578.4,North,Punjab
+O00498,2025-12-26,C0135,Furniture,Product 16,6,4331,0.2,20788.8,1089.97,South,Tamil Nadu
+O00499,2025-05-28,C0244,Office Supplies,Product 21,6,722,0.2,3465.6,980.24,North,Punjab
+O00500,2025-07-01,C0124,Electronics,Product 17,4,4187,0.05,15910.6,1729.73,South,Tamil Nadu
+O00501,2025-04-16,C0062,Electronics,Product 6,10,3016,0.05,28652.0,7012.14,South,Karnataka
+O00502,2025-12-13,C0253,Office Supplies,Product 37,1,4050,0.1,3645.0,747.83,West,Maharashtra
+O00503,2025-05-21,C0066,Office Supplies,Product 4,5,3359,0.05,15955.25,3790.05,West,Maharashtra
+O00504,2025-09-27,C0090,Office Supplies,Product 30,1,4216,0.1,3794.4,563.2,West,Gujarat
+O00505,2025-03-03,C0052,Office Supplies,Product 21,1,196,0.05,186.2,26.97,West,Gujarat
+O00506,2025-07-05,C0176,Office Supplies,Product 24,5,2042,0.1,9189.0,1542.25,East,West Bengal
+O00507,2025-04-05,C0144,Electronics,Product 29,7,3149,0.1,19838.7,5229.11,West,Gujarat
+O00508,2025-04-03,C0196,Electronics,Product 13,5,2031,0.2,8124.0,1284.04,South,Karnataka
+O00509,2025-03-16,C0265,Electronics,Product 35,3,3553,0.15,9060.15,757.59,South,Tamil Nadu
+O00510,2025-06-11,C0084,Furniture,Product 4,9,4751,0.0,42759.0,6396.77,West,Gujarat
+O00511,2025-04-21,C0185,Office Supplies,Product 36,2,3785,0.1,6813.0,783.1,East,Odisha
+O00512,2025-10-13,C0102,Electronics,Product 37,7,1093,0.1,6885.9,1837.45,East,Odisha
+O00513,2025-10-22,C0229,Furniture,Product 6,6,4281,0.15,21833.1,5320.42,South,Tamil Nadu
+O00514,2025-07-15,C0293,Office Supplies,Product 26,3,1472,0.1,3974.4,617.84,East,Odisha
+O00515,2025-02-06,C0137,Furniture,Product 39,4,2668,0.1,9604.8,2048.26,North,Delhi
+O00516,2025-11-27,C0212,Furniture,Product 11,6,4908,0.2,23558.4,6864.48,West,Gujarat
+O00517,2025-04-05,C0204,Office Supplies,Product 7,4,2161,0.0,8644.0,887.24,North,Delhi
+O00518,2025-02-18,C0043,Office Supplies,Product 7,1,315,0.15,267.75,48.46,North,Punjab
+O00519,2025-05-15,C0146,Office Supplies,Product 29,7,2634,0.05,17516.1,1959.16,South,Karnataka
+O00520,2025-11-17,C0167,Office Supplies,Product 31,3,334,0.0,1002.0,216.32,South,Karnataka
+O00521,2025-08-28,C0289,Electronics,Product 28,9,1550,0.2,11160.0,2225.26,East,Odisha
+O00522,2025-09-26,C0188,Furniture,Product 27,9,1960,0.0,17640.0,2830.6,East,Odisha
+O00523,2025-05-14,C0241,Electronics,Product 35,1,4387,0.05,4167.65,566.68,South,Tamil Nadu
+O00524,2025-01-05,C0004,Furniture,Product 36,1,3626,0.1,3263.4,650.24,West,Gujarat
+O00525,2025-07-11,C0200,Office Supplies,Product 25,7,3333,0.05,22164.45,2012.92,South,Tamil Nadu
+O00526,2025-04-23,C0140,Furniture,Product 19,4,4332,0.2,13862.4,3491.85,East,West Bengal
+O00527,2025-11-29,C0234,Electronics,Product 40,2,1594,0.05,3028.6,370.7,East,Odisha
+O00528,2025-08-20,C0274,Electronics,Product 2,6,258,0.05,1470.6,91.78,East,Odisha
+O00529,2025-04-06,C0078,Furniture,Product 1,3,3691,0.0,11073.0,1198.13,North,Punjab
+O00530,2025-09-10,C0017,Furniture,Product 22,5,4182,0.1,18819.0,3122.47,South,Tamil Nadu
+O00531,2025-02-11,C0099,Furniture,Product 17,7,684,0.2,3830.4,641.73,South,Karnataka
+O00532,2025-07-15,C0018,Office Supplies,Product 13,4,3252,0.15,11056.8,1236.05,North,Delhi
+O00533,2025-08-24,C0022,Furniture,Product 48,7,2656,0.1,16732.8,1500.14,North,Delhi
+O00534,2025-10-09,C0112,Furniture,Product 8,5,1727,0.1,7771.5,2112.91,North,Punjab
+O00535,2025-05-01,C0125,Electronics,Product 1,3,2361,0.2,5666.4,452.82,West,Gujarat
+O00536,2025-01-22,C0174,Furniture,Product 49,2,2137,0.05,4060.3,710.47,West,Maharashtra
+O00537,2025-11-17,C0120,Furniture,Product 21,3,4493,0.0,13479.0,1097.96,North,Delhi
+O00538,2025-10-13,C0069,Office Supplies,Product 17,4,274,0.15,931.6,130.0,East,Odisha
+O00539,2025-01-21,C0096,Office Supplies,Product 35,5,4546,0.15,19320.5,1882.67,West,Gujarat
+O00540,2025-06-28,C0080,Furniture,Product 29,10,4642,0.05,44099.0,2964.3,East,Odisha
+O00541,2025-06-01,C0010,Furniture,Product 40,1,4244,0.15,3607.4,842.02,East,Odisha
+O00542,2025-07-06,C0255,Office Supplies,Product 50,2,4515,0.15,7675.5,748.11,South,Tamil Nadu
+O00543,2025-10-10,C0035,Furniture,Product 3,7,2738,0.0,19166.0,1419.51,South,Tamil Nadu
+O00544,2025-03-08,C0293,Electronics,Product 42,2,4076,0.05,7744.4,578.42,South,Karnataka
+O00545,2025-07-18,C0007,Electronics,Product 14,6,1908,0.2,9158.4,2101.5,West,Gujarat
+O00546,2025-12-02,C0213,Furniture,Product 24,1,3056,0.2,2444.8,576.65,West,Maharashtra
+O00547,2025-12-29,C0111,Office Supplies,Product 34,1,676,0.1,608.4,42.27,North,Punjab
+O00548,2025-02-19,C0128,Office Supplies,Product 37,7,1652,0.05,10985.8,1994.45,North,Delhi
+O00549,2025-11-17,C0219,Office Supplies,Product 7,2,4823,0.1,8681.4,1897.95,South,Tamil Nadu
+O00550,2025-03-27,C0227,Office Supplies,Product 23,6,1395,0.2,6696.0,2006.18,South,Tamil Nadu
+O00551,2025-06-11,C0280,Furniture,Product 14,7,2749,0.2,15394.4,1696.16,East,Odisha
+O00552,2025-07-12,C0146,Furniture,Product 39,8,3352,0.0,26816.0,6210.0,East,Odisha
+O00553,2025-01-09,C0012,Electronics,Product 50,5,1917,0.05,9105.75,2403.28,South,Tamil Nadu
+O00554,2025-12-20,C0136,Electronics,Product 24,1,3871,0.1,3483.9,310.16,East,West Bengal
+O00555,2025-10-26,C0112,Furniture,Product 47,5,852,0.2,3408.0,511.03,South,Karnataka
+O00556,2025-02-09,C0154,Electronics,Product 3,8,4820,0.0,38560.0,7666.03,East,Odisha
+O00557,2025-10-23,C0062,Electronics,Product 50,6,2950,0.15,15045.0,2318.89,West,Maharashtra
+O00558,2025-04-27,C0290,Electronics,Product 10,5,4395,0.0,21975.0,2853.0,North,Punjab
+O00559,2025-06-17,C0047,Electronics,Product 15,7,3750,0.2,21000.0,4070.09,South,Karnataka
+O00560,2025-08-10,C0026,Electronics,Product 36,3,2853,0.0,8559.0,1446.16,East,Odisha
+O00561,2025-07-24,C0247,Furniture,Product 36,9,3659,0.05,31284.45,7524.17,East,West Bengal
+O00562,2025-04-12,C0269,Office Supplies,Product 16,10,1706,0.2,13648.0,2784.18,West,Gujarat
+O00563,2025-05-05,C0212,Furniture,Product 28,6,4818,0.0,28908.0,2258.65,North,Punjab
+O00564,2025-07-07,C0087,Furniture,Product 23,6,4965,0.0,29790.0,7221.7,East,West Bengal
+O00565,2025-11-12,C0080,Furniture,Product 49,1,2012,0.05,1911.4,423.07,West,Maharashtra
+O00566,2025-02-13,C0057,Electronics,Product 20,10,1309,0.1,11781.0,629.5,North,Delhi
+O00567,2025-08-19,C0268,Furniture,Product 49,4,4507,0.05,17126.6,1728.94,West,Maharashtra
+O00568,2025-05-13,C0270,Office Supplies,Product 3,1,3185,0.2,2548.0,704.55,West,Maharashtra
+O00569,2025-05-11,C0005,Furniture,Product 5,4,2322,0.0,9288.0,1544.04,South,Karnataka
+O00570,2025-07-18,C0195,Electronics,Product 33,1,2496,0.15,2121.6,228.69,East,Odisha
+O00571,2025-12-30,C0257,Furniture,Product 30,10,4454,0.0,44540.0,4302.76,North,Punjab
+O00572,2025-10-15,C0081,Electronics,Product 2,9,2597,0.1,21035.7,3628.31,North,Delhi
+O00573,2025-06-27,C0032,Office Supplies,Product 41,5,2034,0.2,8136.0,967.94,East,Odisha
+O00574,2025-05-12,C0202,Office Supplies,Product 43,5,1947,0.05,9248.25,1252.64,West,Maharashtra
+O00575,2025-03-12,C0079,Office Supplies,Product 28,10,1963,0.15,16685.5,1836.91,North,Punjab
+O00576,2025-06-09,C0104,Office Supplies,Product 9,3,1793,0.05,5110.05,997.78,East,Odisha
+O00577,2025-06-08,C0273,Electronics,Product 47,10,1394,0.1,12546.0,840.0,South,Tamil Nadu
+O00578,2025-03-02,C0156,Electronics,Product 29,1,2710,0.15,2303.5,668.7,South,Tamil Nadu
+O00579,2025-11-23,C0137,Electronics,Product 39,2,1177,0.05,2236.3,126.46,East,West Bengal
+O00580,2025-10-18,C0245,Electronics,Product 9,1,3043,0.0,3043.0,675.65,South,Karnataka
+O00581,2025-09-15,C0099,Electronics,Product 15,7,4125,0.15,24543.75,2070.96,West,Gujarat
+O00582,2025-01-17,C0034,Furniture,Product 12,7,1923,0.05,12787.95,3062.0,West,Maharashtra
+O00583,2025-08-13,C0195,Furniture,Product 47,4,3602,0.15,12246.8,2988.88,West,Gujarat
+O00584,2025-06-10,C0022,Office Supplies,Product 16,2,3799,0.15,6458.3,1658.18,West,Maharashtra
+O00585,2025-09-23,C0226,Office Supplies,Product 26,7,4328,0.0,30296.0,2952.73,West,Maharashtra
+O00586,2025-06-05,C0265,Electronics,Product 10,7,2511,0.2,14061.6,3933.85,East,Odisha
+O00587,2025-08-26,C0280,Office Supplies,Product 9,9,1027,0.05,8780.85,2148.52,West,Maharashtra
+O00588,2025-07-21,C0104,Furniture,Product 30,1,1565,0.15,1330.25,262.83,West,Gujarat
+O00589,2025-02-16,C0231,Office Supplies,Product 41,3,1112,0.0,3336.0,262.01,East,Odisha
+O00590,2025-07-05,C0023,Office Supplies,Product 50,9,1409,0.15,10778.85,2021.97,North,Punjab
+O00591,2025-03-29,C0159,Electronics,Product 47,3,1565,0.0,4695.0,727.23,East,West Bengal
+O00592,2025-08-17,C0130,Electronics,Product 1,3,1761,0.0,5283.0,1086.4,East,West Bengal
+O00593,2025-08-23,C0244,Office Supplies,Product 30,1,4142,0.05,3934.9,410.09,West,Gujarat
+O00594,2025-07-29,C0143,Office Supplies,Product 40,10,153,0.05,1453.5,393.23,West,Maharashtra
+O00595,2025-11-18,C0017,Electronics,Product 43,3,551,0.1,1487.7,88.04,South,Karnataka
+O00596,2025-10-23,C0083,Electronics,Product 44,1,992,0.15,843.2,251.64,East,Odisha
+O00597,2025-05-26,C0154,Office Supplies,Product 21,10,3050,0.0,30500.0,2235.09,South,Tamil Nadu
+O00598,2025-07-08,C0063,Furniture,Product 45,9,631,0.1,5111.1,857.15,West,Maharashtra
+O00599,2025-05-21,C0293,Office Supplies,Product 47,4,1812,0.2,5798.4,374.26,East,Odisha
+O00600,2025-11-19,C0163,Office Supplies,Product 17,10,2452,0.15,20842.0,4214.48,North,Punjab
+O00601,2025-09-27,C0255,Office Supplies,Product 32,10,4166,0.2,33328.0,7741.97,East,West Bengal
+O00602,2025-04-03,C0061,Electronics,Product 48,1,1068,0.0,1068.0,177.52,South,Tamil Nadu
+O00603,2025-04-17,C0109,Electronics,Product 1,6,2964,0.2,14227.2,3578.3,West,Gujarat
+O00604,2025-11-24,C0166,Furniture,Product 50,2,2621,0.1,4717.8,833.51,South,Tamil Nadu
+O00605,2025-01-04,C0090,Furniture,Product 13,7,4760,0.2,26656.0,7730.99,North,Punjab
+O00606,2025-06-19,C0236,Furniture,Product 35,1,1212,0.15,1030.2,91.53,East,Odisha
+O00607,2025-06-21,C0162,Office Supplies,Product 36,1,4368,0.1,3931.2,751.79,West,Gujarat
+O00608,2025-10-02,C0144,Office Supplies,Product 2,6,2996,0.0,17976.0,5256.24,North,Delhi
+O00609,2025-06-23,C0158,Office Supplies,Product 46,10,3291,0.05,31264.5,6215.32,West,Maharashtra
+O00610,2025-06-11,C0155,Furniture,Product 14,2,4171,0.05,7924.9,1132.44,North,Punjab
+O00611,2025-09-26,C0228,Electronics,Product 33,6,406,0.05,2314.2,644.13,East,West Bengal
+O00612,2025-01-13,C0168,Electronics,Product 10,6,4060,0.2,19488.0,2486.47,West,Maharashtra
+O00613,2025-02-20,C0268,Office Supplies,Product 8,1,3863,0.15,3283.55,750.03,South,Karnataka
+O00614,2025-01-03,C0024,Office Supplies,Product 7,10,813,0.1,7317.0,1219.88,East,West Bengal
+O00615,2025-09-24,C0147,Office Supplies,Product 18,5,1819,0.1,8185.5,819.69,East,West Bengal
+O00616,2025-09-30,C0059,Office Supplies,Product 1,2,2333,0.05,4432.7,396.17,East,Odisha
+O00617,2025-11-15,C0146,Office Supplies,Product 37,6,4600,0.1,24840.0,2925.23,North,Delhi
+O00618,2025-05-06,C0067,Furniture,Product 2,10,2874,0.2,22992.0,3699.69,South,Karnataka
+O00619,2025-08-30,C0229,Furniture,Product 40,1,805,0.15,684.25,101.25,North,Delhi
+O00620,2025-07-02,C0048,Electronics,Product 45,9,743,0.15,5683.95,1091.02,East,Odisha
+O00621,2025-08-28,C0074,Furniture,Product 40,8,3954,0.05,30050.4,8620.32,North,Punjab
+O00622,2025-05-13,C0034,Electronics,Product 31,6,2760,0.15,14076.0,2419.34,East,Odisha
+O00623,2025-02-27,C0066,Furniture,Product 33,3,2412,0.1,6512.4,1309.71,East,Odisha
+O00624,2025-02-22,C0206,Furniture,Product 38,9,681,0.1,5516.1,1010.47,West,Maharashtra
+O00625,2025-07-31,C0107,Office Supplies,Product 45,3,4051,0.15,10330.05,687.1,South,Karnataka
+O00626,2025-10-30,C0040,Office Supplies,Product 48,6,4560,0.05,25992.0,2424.31,West,Gujarat
+O00627,2025-12-31,C0228,Office Supplies,Product 12,10,3892,0.1,35028.0,6612.3,West,Maharashtra
+O00628,2025-06-07,C0032,Office Supplies,Product 6,2,4985,0.15,8474.5,1117.38,West,Maharashtra
+O00629,2025-04-22,C0296,Electronics,Product 29,3,3810,0.2,9144.0,1123.58,South,Karnataka
+O00630,2025-04-11,C0177,Furniture,Product 6,10,2594,0.15,22049.0,5059.09,South,Tamil Nadu
+O00631,2025-10-26,C0028,Electronics,Product 1,5,611,0.1,2749.5,756.85,North,Punjab
+O00632,2025-12-27,C0202,Furniture,Product 41,1,2027,0.15,1722.95,388.62,East,West Bengal
+O00633,2025-06-12,C0244,Furniture,Product 9,7,4565,0.05,30357.25,6545.69,West,Gujarat
+O00634,2025-04-07,C0037,Furniture,Product 42,3,2463,0.05,7019.55,586.62,West,Gujarat
+O00635,2025-01-09,C0213,Office Supplies,Product 30,7,1212,0.0,8484.0,715.24,South,Tamil Nadu
+O00636,2025-12-23,C0197,Furniture,Product 23,9,3574,0.2,25732.8,6562.32,West,Maharashtra
+O00637,2025-04-26,C0122,Office Supplies,Product 46,1,4834,0.15,4108.9,1075.3,South,Tamil Nadu
+O00638,2025-09-14,C0291,Office Supplies,Product 31,10,3106,0.0,31060.0,9148.98,East,Odisha
+O00639,2025-12-27,C0270,Office Supplies,Product 49,8,755,0.05,5738.0,1334.35,East,West Bengal
+O00640,2025-05-24,C0040,Office Supplies,Product 44,10,824,0.05,7828.0,1315.99,West,Maharashtra
+O00641,2025-11-21,C0241,Furniture,Product 37,9,188,0.15,1438.2,235.16,East,West Bengal
+O00642,2025-06-19,C0156,Furniture,Product 47,5,1472,0.0,7360.0,1646.89,West,Gujarat
+O00643,2025-10-16,C0150,Office Supplies,Product 48,8,4836,0.05,36753.6,7101.35,East,West Bengal
+O00644,2025-11-16,C0143,Furniture,Product 17,2,1138,0.2,1820.8,126.03,North,Punjab
+O00645,2025-03-09,C0078,Furniture,Product 43,1,1013,0.2,810.4,75.9,East,Odisha
+O00646,2025-08-17,C0017,Furniture,Product 22,4,4072,0.05,15473.6,3865.97,East,West Bengal
+O00647,2025-02-13,C0086,Furniture,Product 14,7,3238,0.05,21532.7,4633.12,South,Karnataka
+O00648,2025-10-23,C0205,Office Supplies,Product 31,5,1050,0.0,5250.0,482.48,East,West Bengal
+O00649,2025-06-04,C0223,Furniture,Product 1,7,3987,0.1,25118.1,2167.38,West,Maharashtra
+O00650,2025-05-28,C0273,Office Supplies,Product 41,6,4443,0.0,26658.0,1981.78,West,Gujarat
+O00651,2025-07-01,C0300,Furniture,Product 26,5,2287,0.0,11435.0,1301.71,West,Gujarat
+O00652,2025-08-25,C0005,Office Supplies,Product 5,6,1573,0.1,8494.2,1587.59,South,Karnataka
+O00653,2025-01-07,C0146,Office Supplies,Product 17,2,3753,0.1,6755.4,708.33,West,Maharashtra
+O00654,2025-04-09,C0112,Office Supplies,Product 39,2,565,0.2,904.0,193.59,North,Delhi
+O00655,2025-11-23,C0290,Electronics,Product 12,10,1164,0.15,9894.0,2118.29,North,Delhi
+O00656,2025-02-26,C0142,Furniture,Product 50,8,720,0.15,4896.0,1374.18,South,Tamil Nadu
+O00657,2025-08-07,C0171,Electronics,Product 4,2,2371,0.0,4742.0,690.91,East,Odisha
+O00658,2025-05-13,C0092,Furniture,Product 42,2,4128,0.05,7843.2,1588.84,East,West Bengal
+O00659,2025-09-09,C0227,Office Supplies,Product 46,7,1889,0.2,10578.4,2230.29,North,Delhi
+O00660,2025-05-13,C0010,Electronics,Product 32,2,4780,0.1,8604.0,2102.04,North,Delhi
+O00661,2025-03-18,C0201,Office Supplies,Product 37,7,2282,0.05,15175.3,3414.65,North,Delhi
+O00662,2025-01-02,C0197,Furniture,Product 45,7,674,0.2,3774.4,401.83,West,Gujarat
+O00663,2025-09-04,C0047,Furniture,Product 24,5,3381,0.0,16905.0,3517.39,North,Punjab
+O00664,2025-10-01,C0197,Furniture,Product 43,5,1763,0.05,8374.25,1579.54,East,West Bengal
+O00665,2025-04-08,C0225,Electronics,Product 48,6,4085,0.0,24510.0,6649.65,East,Odisha
+O00666,2025-04-08,C0033,Electronics,Product 35,1,4957,0.05,4709.15,811.42,South,Karnataka
+O00667,2025-11-26,C0173,Office Supplies,Product 47,8,234,0.0,1872.0,252.39,East,Odisha
+O00668,2025-01-22,C0297,Electronics,Product 15,9,3854,0.2,27748.8,2420.76,West,Maharashtra
+O00669,2025-02-06,C0067,Furniture,Product 1,1,3960,0.2,3168.0,194.67,North,Delhi
+O00670,2025-03-30,C0055,Electronics,Product 8,8,1498,0.2,9587.2,632.65,North,Punjab
+O00671,2025-09-12,C0295,Electronics,Product 35,7,2863,0.15,17034.85,2232.57,South,Karnataka
+O00672,2025-03-12,C0141,Electronics,Product 10,10,1520,0.1,13680.0,900.22,East,West Bengal
+O00673,2025-08-01,C0021,Office Supplies,Product 9,3,3693,0.05,10525.05,2961.95,South,Tamil Nadu
+O00674,2025-02-21,C0046,Electronics,Product 46,8,761,0.0,6088.0,315.39,West,Maharashtra
+O00675,2025-11-30,C0139,Office Supplies,Product 34,8,1139,0.05,8656.4,742.48,East,Odisha
+O00676,2025-08-19,C0256,Electronics,Product 40,10,408,0.2,3264.0,310.08,West,Maharashtra
+O00677,2025-02-15,C0272,Furniture,Product 7,1,4668,0.05,4434.6,434.48,East,Odisha
+O00678,2025-11-13,C0077,Furniture,Product 44,4,2364,0.0,9456.0,930.75,East,West Bengal
+O00679,2025-08-31,C0223,Electronics,Product 17,1,542,0.1,487.8,59.15,West,Maharashtra
+O00680,2025-06-21,C0015,Electronics,Product 32,1,4502,0.05,4276.9,382.83,West,Maharashtra
+O00681,2025-09-21,C0102,Electronics,Product 48,8,4955,0.2,31712.0,4169.91,North,Delhi
+O00682,2025-12-13,C0212,Electronics,Product 13,6,1965,0.0,11790.0,1288.41,East,West Bengal
+O00683,2025-07-12,C0075,Furniture,Product 14,10,4068,0.0,40680.0,11090.27,South,Karnataka
+O00684,2025-11-09,C0184,Furniture,Product 18,6,1217,0.15,6206.7,1427.26,West,Maharashtra
+O00685,2025-04-14,C0239,Electronics,Product 30,10,588,0.1,5292.0,445.19,East,West Bengal
+O00686,2025-08-03,C0296,Electronics,Product 36,5,1384,0.2,5536.0,1530.12,South,Tamil Nadu
+O00687,2025-04-28,C0237,Office Supplies,Product 18,8,1873,0.2,11987.2,2018.31,North,Punjab
+O00688,2025-01-08,C0077,Electronics,Product 37,6,3657,0.2,17553.6,1853.69,West,Maharashtra
+O00689,2025-01-03,C0202,Electronics,Product 31,8,4230,0.0,33840.0,5293.4,West,Maharashtra
+O00690,2025-12-23,C0209,Furniture,Product 14,4,780,0.2,2496.0,594.72,North,Punjab
+O00691,2025-03-09,C0083,Electronics,Product 46,2,230,0.15,391.0,84.95,East,Odisha
+O00692,2025-08-24,C0190,Furniture,Product 41,3,3420,0.05,9747.0,2412.04,North,Punjab
+O00693,2025-08-26,C0139,Furniture,Product 45,6,4449,0.0,26694.0,3313.99,North,Delhi
+O00694,2025-11-10,C0187,Office Supplies,Product 4,6,549,0.2,2635.2,754.54,South,Karnataka
+O00695,2025-02-26,C0287,Furniture,Product 46,10,434,0.1,3906.0,553.12,West,Gujarat
+O00696,2025-02-04,C0298,Furniture,Product 45,4,4520,0.0,18080.0,3837.65,South,Karnataka
+O00697,2025-04-18,C0033,Furniture,Product 24,5,4225,0.15,17956.25,2141.94,South,Tamil Nadu
+O00698,2025-06-26,C0273,Office Supplies,Product 19,9,1105,0.15,8453.25,1922.75,West,Gujarat
+O00699,2025-08-20,C0092,Electronics,Product 19,8,815,0.0,6520.0,962.81,East,West Bengal
+O00700,2025-02-09,C0105,Furniture,Product 34,2,1312,0.15,2230.4,195.44,North,Delhi
+O00701,2025-11-18,C0228,Furniture,Product 48,9,1181,0.15,9034.65,1234.81,North,Punjab
+O00702,2025-11-27,C0267,Electronics,Product 42,2,280,0.05,532.0,137.65,North,Punjab
+O00703,2025-06-21,C0272,Office Supplies,Product 36,6,4082,0.2,19593.6,4241.31,West,Gujarat
+O00704,2025-08-16,C0117,Office Supplies,Product 31,3,2610,0.05,7438.5,1839.67,West,Gujarat
+O00705,2025-07-10,C0083,Electronics,Product 46,6,2429,0.15,12387.9,3580.77,East,West Bengal
+O00706,2025-10-02,C0163,Electronics,Product 37,3,1420,0.05,4047.0,320.64,East,West Bengal
+O00707,2025-03-06,C0163,Furniture,Product 23,3,1780,0.2,4272.0,968.82,West,Gujarat
+O00708,2025-03-17,C0013,Office Supplies,Product 26,3,4471,0.1,12071.7,970.23,East,Odisha
+O00709,2025-09-13,C0170,Furniture,Product 42,3,135,0.2,324.0,95.22,South,Tamil Nadu
+O00710,2025-12-28,C0227,Furniture,Product 22,10,1304,0.2,10432.0,2421.64,East,Odisha
+O00711,2025-12-19,C0206,Electronics,Product 40,3,4613,0.0,13839.0,1757.84,North,Punjab
+O00712,2025-04-23,C0299,Electronics,Product 34,6,550,0.2,2640.0,555.27,West,Gujarat
+O00713,2025-04-24,C0045,Electronics,Product 33,2,4510,0.15,7667.0,1681.11,East,West Bengal
+O00714,2025-07-21,C0185,Furniture,Product 26,10,4290,0.0,42900.0,11888.09,South,Tamil Nadu
+O00715,2025-03-17,C0158,Furniture,Product 29,6,199,0.1,1074.6,146.39,West,Gujarat
+O00716,2025-10-15,C0218,Office Supplies,Product 47,8,3504,0.15,23827.2,2910.7,North,Delhi
+O00717,2025-08-01,C0269,Electronics,Product 22,4,2584,0.15,8785.6,2610.16,South,Karnataka
+O00718,2025-02-03,C0237,Electronics,Product 46,7,2339,0.15,13917.05,1304.35,West,Maharashtra
+O00719,2025-10-18,C0155,Electronics,Product 38,7,2471,0.2,13837.6,2389.01,South,Karnataka
+O00720,2025-06-05,C0242,Electronics,Product 8,1,120,0.05,114.0,13.19,West,Gujarat
+O00721,2025-12-01,C0142,Electronics,Product 32,8,2104,0.0,16832.0,1343.84,East,Odisha
+O00722,2025-02-04,C0062,Office Supplies,Product 24,7,2212,0.15,13161.4,3863.72,East,Odisha
+O00723,2025-09-20,C0070,Electronics,Product 23,10,579,0.05,5500.5,714.63,North,Punjab
+O00724,2025-03-25,C0272,Furniture,Product 41,7,3016,0.0,21112.0,2585.46,North,Punjab
+O00725,2025-02-09,C0162,Electronics,Product 44,10,1469,0.2,11752.0,1535.42,South,Karnataka
+O00726,2025-06-04,C0007,Electronics,Product 9,9,4851,0.1,39293.1,10052.3,East,Odisha
+O00727,2025-09-23,C0080,Furniture,Product 33,7,2887,0.05,19198.55,1451.5,East,Odisha
+O00728,2025-04-24,C0009,Furniture,Product 31,8,725,0.0,5800.0,1477.32,South,Karnataka
+O00729,2025-06-28,C0176,Electronics,Product 12,8,4995,0.2,31968.0,7701.01,East,Odisha
+O00730,2025-12-30,C0073,Office Supplies,Product 45,2,1921,0.05,3649.9,964.32,East,West Bengal
+O00731,2025-04-27,C0058,Electronics,Product 5,3,743,0.15,1894.65,421.95,East,West Bengal
+O00732,2025-01-10,C0263,Electronics,Product 38,4,983,0.0,3932.0,976.17,West,Gujarat
+O00733,2025-01-31,C0050,Furniture,Product 8,1,642,0.1,577.8,125.32,West,Maharashtra
+O00734,2025-11-05,C0143,Electronics,Product 38,6,339,0.0,2034.0,175.72,South,Karnataka
+O00735,2025-06-28,C0051,Office Supplies,Product 38,10,2081,0.2,16648.0,3205.72,East,West Bengal
+O00736,2025-01-08,C0051,Furniture,Product 14,3,4500,0.0,13500.0,3960.83,South,Karnataka
+O00737,2025-09-16,C0055,Office Supplies,Product 12,10,1616,0.15,13736.0,2999.69,West,Gujarat
+O00738,2025-07-01,C0161,Electronics,Product 8,9,1964,0.15,15024.6,1175.09,West,Gujarat
+O00739,2025-08-27,C0043,Furniture,Product 21,6,2461,0.2,11812.8,2723.25,North,Delhi
+O00740,2025-09-10,C0209,Furniture,Product 19,8,2655,0.15,18054.0,1922.18,North,Punjab
+O00741,2025-08-08,C0252,Furniture,Product 44,6,1568,0.0,9408.0,2819.4,South,Karnataka
+O00742,2025-02-23,C0053,Office Supplies,Product 48,2,1076,0.05,2044.4,304.01,West,Gujarat
+O00743,2025-03-28,C0207,Electronics,Product 8,6,1740,0.2,8352.0,2179.93,North,Punjab
+O00744,2025-04-30,C0205,Furniture,Product 23,10,4963,0.1,44667.0,10678.8,West,Gujarat
+O00745,2025-09-01,C0129,Office Supplies,Product 32,5,1307,0.15,5554.75,427.77,West,Gujarat
+O00746,2025-09-12,C0014,Electronics,Product 12,2,532,0.0,1064.0,185.7,South,Karnataka
+O00747,2025-07-15,C0267,Furniture,Product 50,10,889,0.0,8890.0,1913.75,East,West Bengal
+O00748,2025-09-10,C0176,Furniture,Product 35,8,4116,0.2,26342.4,3040.34,West,Maharashtra
+O00749,2025-10-07,C0193,Furniture,Product 29,2,3242,0.15,5511.4,708.99,North,Delhi
+O00750,2025-08-24,C0069,Electronics,Product 20,9,2582,0.05,22076.1,3816.29,North,Delhi
+O00751,2025-07-19,C0244,Office Supplies,Product 36,8,4636,0.2,29670.4,5727.95,West,Maharashtra
+O00752,2025-03-22,C0181,Furniture,Product 50,8,4941,0.15,33598.8,6862.05,North,Punjab
+O00753,2025-05-26,C0179,Electronics,Product 48,10,469,0.05,4455.5,1155.02,East,West Bengal
+O00754,2025-10-26,C0211,Furniture,Product 23,2,3607,0.1,6492.6,1934.71,North,Punjab
+O00755,2025-01-29,C0034,Electronics,Product 20,5,4954,0.0,24770.0,6876.08,South,Karnataka
+O00756,2025-02-28,C0217,Electronics,Product 37,9,2771,0.0,24939.0,4120.6,East,West Bengal
+O00757,2025-09-21,C0194,Electronics,Product 37,8,4916,0.0,39328.0,11658.44,West,Gujarat
+O00758,2025-07-19,C0174,Furniture,Product 11,2,1786,0.1,3214.8,559.96,East,West Bengal
+O00759,2025-11-11,C0275,Furniture,Product 14,4,4171,0.0,16684.0,4339.43,East,Odisha
+O00760,2025-05-28,C0048,Furniture,Product 46,10,3393,0.05,32233.5,6644.71,East,West Bengal
+O00761,2025-10-24,C0108,Furniture,Product 23,2,4740,0.2,7584.0,1280.31,North,Punjab
+O00762,2025-02-09,C0129,Furniture,Product 40,9,2666,0.05,22794.3,3500.72,East,Odisha
+O00763,2025-09-21,C0240,Electronics,Product 18,9,1628,0.2,11721.6,2048.95,West,Maharashtra
+O00764,2025-11-23,C0078,Office Supplies,Product 48,4,3084,0.15,10485.6,911.58,West,Maharashtra
+O00765,2025-12-17,C0137,Furniture,Product 19,6,627,0.05,3573.9,934.55,East,Odisha
+O00766,2025-11-27,C0077,Office Supplies,Product 13,10,2034,0.15,17289.0,1895.23,South,Tamil Nadu
+O00767,2025-01-15,C0019,Furniture,Product 13,8,4686,0.15,31864.8,4955.13,South,Tamil Nadu
+O00768,2025-03-23,C0022,Electronics,Product 47,5,2375,0.2,9500.0,892.96,East,West Bengal
+O00769,2025-09-06,C0209,Electronics,Product 24,6,2541,0.0,15246.0,4194.84,North,Delhi
+O00770,2025-12-10,C0257,Office Supplies,Product 8,3,2033,0.0,6099.0,1175.54,North,Punjab
+O00771,2025-09-25,C0300,Electronics,Product 48,4,1101,0.1,3963.6,524.47,East,Odisha
+O00772,2025-07-19,C0141,Electronics,Product 29,3,975,0.05,2778.75,287.68,South,Tamil Nadu
+O00773,2025-07-29,C0217,Furniture,Product 31,9,3169,0.0,28521.0,3682.7,East,West Bengal
+O00774,2025-12-16,C0011,Electronics,Product 42,6,3993,0.1,21562.2,5505.72,South,Tamil Nadu
+O00775,2025-11-07,C0186,Office Supplies,Product 44,4,2172,0.2,6950.4,1015.96,North,Delhi
+O00776,2025-03-04,C0121,Furniture,Product 20,1,3319,0.1,2987.1,374.05,South,Tamil Nadu
+O00777,2025-04-18,C0042,Office Supplies,Product 50,6,3428,0.0,20568.0,2437.5,South,Tamil Nadu
+O00778,2025-09-09,C0260,Furniture,Product 5,7,922,0.05,6131.3,1377.22,West,Gujarat
+O00779,2025-06-30,C0070,Furniture,Product 1,1,526,0.05,499.7,103.71,West,Gujarat
+O00780,2025-07-25,C0265,Furniture,Product 46,10,773,0.0,7730.0,691.49,South,Tamil Nadu
+O00781,2025-11-29,C0168,Furniture,Product 19,8,4018,0.05,30536.8,3516.92,South,Tamil Nadu
+O00782,2025-04-12,C0293,Furniture,Product 15,3,3323,0.15,8473.65,2425.07,North,Punjab
+O00783,2025-01-11,C0087,Electronics,Product 4,8,1724,0.1,12412.8,2796.79,North,Delhi
+O00784,2025-07-25,C0061,Electronics,Product 1,2,3114,0.05,5916.6,1696.95,West,Gujarat
+O00785,2025-09-27,C0098,Office Supplies,Product 18,8,1070,0.05,8132.0,1857.28,West,Gujarat
+O00786,2025-05-28,C0145,Electronics,Product 47,7,1792,0.2,10035.2,1042.57,West,Gujarat
+O00787,2025-12-13,C0135,Electronics,Product 16,7,1295,0.0,9065.0,1110.9,South,Tamil Nadu
+O00788,2025-11-13,C0069,Furniture,Product 21,10,3853,0.0,38530.0,2025.91,West,Maharashtra
+O00789,2025-12-21,C0049,Office Supplies,Product 36,7,3567,0.2,19975.2,2278.3,West,Maharashtra
+O00790,2025-01-31,C0024,Electronics,Product 1,8,3002,0.2,19212.8,5472.39,North,Punjab
+O00791,2025-05-10,C0092,Furniture,Product 17,6,1183,0.2,5678.4,342.3,West,Gujarat
+O00792,2025-03-28,C0222,Furniture,Product 10,3,834,0.1,2251.8,512.43,West,Gujarat
+O00793,2025-05-14,C0221,Electronics,Product 19,3,4189,0.1,11310.3,2680.04,North,Punjab
+O00794,2025-05-15,C0078,Furniture,Product 36,3,2684,0.15,6844.2,1648.9,East,Odisha
+O00795,2025-12-03,C0241,Electronics,Product 17,3,547,0.05,1558.95,149.32,West,Maharashtra
+O00796,2025-03-25,C0288,Electronics,Product 32,8,434,0.15,2951.2,410.6,West,Gujarat
+O00797,2025-08-23,C0146,Office Supplies,Product 12,3,1112,0.1,3002.4,220.36,West,Maharashtra
+O00798,2025-03-28,C0040,Office Supplies,Product 16,1,4409,0.2,3527.2,335.59,East,West Bengal
+O00799,2025-09-13,C0055,Electronics,Product 21,5,1099,0.15,4670.75,669.74,North,Punjab
+O00800,2025-03-20,C0003,Furniture,Product 22,8,3819,0.1,27496.8,5459.52,North,Delhi
+O00801,2025-01-23,C0145,Office Supplies,Product 21,10,1159,0.05,11010.5,2926.81,West,Gujarat
+O00802,2025-01-29,C0205,Electronics,Product 6,7,2190,0.05,14563.5,1602.28,North,Punjab
+O00803,2025-01-11,C0252,Furniture,Product 28,7,2434,0.05,16186.1,1297.32,South,Karnataka
+O00804,2025-06-08,C0229,Office Supplies,Product 25,2,3110,0.2,4976.0,497.44,South,Tamil Nadu
+O00805,2025-09-01,C0219,Electronics,Product 6,7,3116,0.2,17449.6,1685.44,East,Odisha
+O00806,2025-01-21,C0269,Office Supplies,Product 6,4,1370,0.15,4658.0,846.92,East,Odisha
+O00807,2025-05-29,C0154,Electronics,Product 16,8,2560,0.05,19456.0,5759.88,West,Gujarat
+O00808,2025-09-25,C0263,Office Supplies,Product 7,1,4613,0.0,4613.0,1288.53,West,Gujarat
+O00809,2025-09-19,C0300,Electronics,Product 6,8,4756,0.1,34243.2,4755.16,West,Gujarat
+O00810,2025-09-15,C0024,Office Supplies,Product 6,8,1570,0.05,11932.0,3111.0,North,Delhi
+O00811,2025-08-02,C0175,Office Supplies,Product 12,8,3785,0.2,24224.0,6103.44,East,Odisha
+O00812,2025-04-19,C0010,Office Supplies,Product 1,10,2224,0.0,22240.0,3523.92,South,Karnataka
+O00813,2025-07-22,C0250,Electronics,Product 20,8,3869,0.15,26309.2,7029.69,North,Delhi
+O00814,2025-11-13,C0058,Furniture,Product 2,2,1124,0.05,2135.6,114.19,East,Odisha
+O00815,2025-12-23,C0276,Electronics,Product 13,8,1289,0.05,9796.4,1557.11,South,Karnataka
+O00816,2025-02-14,C0079,Electronics,Product 48,8,3556,0.0,28448.0,2250.66,East,Odisha
+O00817,2025-12-26,C0151,Furniture,Product 37,1,3782,0.2,3025.6,334.81,West,Gujarat
+O00818,2025-07-20,C0297,Electronics,Product 39,2,3637,0.15,6182.9,1620.87,North,Punjab
+O00819,2025-10-11,C0250,Furniture,Product 15,7,4082,0.2,22859.2,4520.63,East,West Bengal
+O00820,2025-02-01,C0214,Office Supplies,Product 31,6,4632,0.0,27792.0,3250.61,North,Punjab
+O00821,2025-03-01,C0099,Furniture,Product 31,7,270,0.05,1795.5,219.06,West,Gujarat
+O00822,2025-06-26,C0240,Office Supplies,Product 9,4,4914,0.1,17690.4,4960.99,West,Maharashtra
+O00823,2025-05-31,C0145,Office Supplies,Product 45,6,3969,0.05,22623.3,4648.2,West,Gujarat
+O00824,2025-02-14,C0213,Electronics,Product 32,4,1380,0.2,4416.0,764.17,West,Maharashtra
+O00825,2025-06-05,C0183,Office Supplies,Product 44,1,248,0.1,223.2,60.31,South,Karnataka
+O00826,2025-03-23,C0062,Electronics,Product 36,6,3627,0.0,21762.0,4447.95,South,Karnataka
+O00827,2025-04-25,C0078,Furniture,Product 45,6,482,0.2,2313.6,270.4,West,Gujarat
+O00828,2025-09-21,C0053,Furniture,Product 36,8,1008,0.0,8064.0,1979.01,North,Delhi
+O00829,2025-01-22,C0150,Office Supplies,Product 46,2,1782,0.1,3207.6,286.3,North,Delhi
+O00830,2025-08-15,C0104,Electronics,Product 29,6,2841,0.05,16193.7,1307.57,West,Maharashtra
+O00831,2025-08-01,C0137,Furniture,Product 24,6,2449,0.2,11755.2,1091.06,North,Delhi
+O00832,2025-08-01,C0220,Electronics,Product 27,9,3554,0.05,30386.7,2567.63,East,West Bengal
+O00833,2025-07-29,C0265,Electronics,Product 5,8,1292,0.0,10336.0,2371.14,West,Gujarat
+O00834,2025-02-13,C0019,Furniture,Product 43,3,3655,0.0,10965.0,1626.29,East,Odisha
+O00835,2025-11-25,C0284,Office Supplies,Product 20,9,2522,0.15,19293.3,2903.66,South,Karnataka
+O00836,2025-06-10,C0106,Furniture,Product 35,9,1303,0.15,9967.95,1610.3,East,West Bengal
+O00837,2025-11-16,C0276,Office Supplies,Product 22,7,1716,0.1,10810.8,768.33,West,Gujarat
+O00838,2025-07-19,C0175,Electronics,Product 49,2,4291,0.2,6865.6,879.23,South,Tamil Nadu
+O00839,2025-11-22,C0156,Electronics,Product 47,9,4953,0.1,40119.3,4426.56,South,Karnataka
+O00840,2025-08-05,C0064,Furniture,Product 29,5,4257,0.1,19156.5,1550.78,North,Delhi
+O00841,2025-06-02,C0274,Furniture,Product 39,4,4864,0.2,15564.8,3559.07,North,Punjab
+O00842,2025-04-30,C0127,Furniture,Product 7,10,1246,0.15,10591.0,1905.5,East,Odisha
+O00843,2025-06-17,C0042,Furniture,Product 6,2,1300,0.15,2210.0,568.21,South,Tamil Nadu
+O00844,2025-02-01,C0270,Furniture,Product 26,4,3754,0.0,15016.0,2137.13,West,Maharashtra
+O00845,2025-10-29,C0251,Office Supplies,Product 47,8,3568,0.15,24262.4,5392.43,West,Gujarat
+O00846,2025-08-02,C0263,Office Supplies,Product 34,3,4071,0.15,10381.05,854.84,South,Karnataka
+O00847,2025-03-02,C0061,Furniture,Product 39,1,1384,0.2,1107.2,157.59,South,Tamil Nadu
+O00848,2025-07-29,C0061,Furniture,Product 24,10,2472,0.0,24720.0,4466.76,North,Delhi
+O00849,2025-06-06,C0216,Furniture,Product 4,8,329,0.05,2500.4,213.87,East,Odisha
+O00850,2025-06-06,C0035,Electronics,Product 3,8,117,0.0,936.0,174.92,East,West Bengal
+O00851,2025-08-02,C0068,Office Supplies,Product 49,8,2867,0.15,19495.6,3290.99,West,Gujarat
+O00852,2025-03-12,C0210,Office Supplies,Product 25,8,1320,0.1,9504.0,687.41,West,Gujarat
+O00853,2025-04-30,C0085,Office Supplies,Product 46,1,3729,0.1,3356.1,709.75,West,Gujarat
+O00854,2025-01-13,C0278,Office Supplies,Product 37,9,797,0.05,6814.35,1967.93,East,West Bengal
+O00855,2025-01-28,C0010,Office Supplies,Product 18,1,1085,0.2,868.0,82.4,South,Tamil Nadu
+O00856,2025-04-16,C0252,Electronics,Product 2,9,2724,0.15,20838.6,4109.86,South,Tamil Nadu
+O00857,2025-06-24,C0047,Furniture,Product 8,1,4424,0.1,3981.6,579.33,West,Maharashtra
+O00858,2025-02-20,C0209,Electronics,Product 44,3,2193,0.0,6579.0,582.62,South,Tamil Nadu
+O00859,2025-03-28,C0164,Electronics,Product 10,1,579,0.1,521.1,76.85,North,Punjab
+O00860,2025-07-31,C0122,Furniture,Product 32,2,524,0.05,995.6,109.42,East,Odisha
+O00861,2025-09-18,C0034,Furniture,Product 31,1,2707,0.15,2300.95,433.22,West,Maharashtra
+O00862,2025-01-15,C0127,Electronics,Product 49,5,4638,0.2,18552.0,4058.7,West,Maharashtra
+O00863,2025-10-12,C0257,Office Supplies,Product 14,7,3753,0.0,26271.0,6871.69,South,Tamil Nadu
+O00864,2025-03-14,C0001,Electronics,Product 30,9,3571,0.2,25711.2,4189.27,East,West Bengal
+O00865,2025-11-14,C0195,Electronics,Product 23,1,4050,0.1,3645.0,727.06,East,West Bengal
+O00866,2025-11-20,C0046,Electronics,Product 26,3,4475,0.2,10740.0,724.78,South,Tamil Nadu
+O00867,2025-12-24,C0259,Office Supplies,Product 21,9,2389,0.15,18275.85,1877.16,North,Delhi
+O00868,2025-12-16,C0165,Office Supplies,Product 22,8,2336,0.05,17753.6,3827.13,East,Odisha
+O00869,2025-04-18,C0005,Electronics,Product 44,3,116,0.2,278.4,47.09,West,Gujarat
+O00870,2025-03-30,C0228,Furniture,Product 44,9,764,0.0,6876.0,1269.74,West,Gujarat
+O00871,2025-03-05,C0005,Office Supplies,Product 8,6,3268,0.05,18627.6,4839.2,East,Odisha
+O00872,2025-08-25,C0184,Furniture,Product 13,1,1914,0.0,1914.0,458.6,East,West Bengal
+O00873,2025-02-16,C0108,Electronics,Product 1,8,3073,0.0,24584.0,2954.73,East,West Bengal
+O00874,2025-04-11,C0100,Furniture,Product 43,10,4198,0.15,35683.0,3304.93,West,Maharashtra
+O00875,2025-10-17,C0292,Office Supplies,Product 15,3,632,0.05,1801.2,206.97,South,Karnataka
+O00876,2025-09-25,C0287,Office Supplies,Product 30,1,4465,0.2,3572.0,404.46,East,West Bengal
+O00877,2025-01-02,C0266,Furniture,Product 30,7,3433,0.1,21627.9,1739.52,West,Maharashtra
+O00878,2025-09-11,C0273,Office Supplies,Product 29,4,484,0.1,1742.4,487.17,East,West Bengal
+O00879,2025-06-11,C0116,Electronics,Product 45,6,770,0.2,3696.0,931.09,North,Punjab
+O00880,2025-08-05,C0050,Electronics,Product 2,3,2797,0.1,7551.9,496.24,North,Delhi
+O00881,2025-09-03,C0123,Office Supplies,Product 22,6,2151,0.05,12260.7,943.59,West,Maharashtra
+O00882,2025-01-28,C0297,Electronics,Product 8,10,3692,0.0,36920.0,7617.97,East,West Bengal
+O00883,2025-02-13,C0227,Furniture,Product 4,6,632,0.05,3602.4,235.96,North,Delhi
+O00884,2025-06-04,C0196,Electronics,Product 26,1,4681,0.0,4681.0,579.18,West,Maharashtra
+O00885,2025-02-19,C0220,Office Supplies,Product 40,10,186,0.15,1581.0,230.79,West,Maharashtra
+O00886,2025-11-14,C0099,Office Supplies,Product 7,1,3819,0.2,3055.2,403.43,North,Punjab
+O00887,2025-02-22,C0132,Office Supplies,Product 23,4,4795,0.05,18221.0,3814.4,North,Delhi
+O00888,2025-08-04,C0160,Electronics,Product 38,4,1227,0.0,4908.0,319.62,West,Gujarat
+O00889,2025-08-12,C0176,Office Supplies,Product 19,9,1292,0.05,11046.6,1848.99,East,Odisha
+O00890,2025-07-08,C0217,Electronics,Product 23,4,4254,0.2,13612.8,3602.98,North,Delhi
+O00891,2025-04-11,C0240,Electronics,Product 39,6,1651,0.15,8420.1,1883.54,South,Karnataka
+O00892,2025-12-21,C0233,Office Supplies,Product 3,5,3529,0.1,15880.5,1438.3,East,Odisha
+O00893,2025-09-11,C0123,Office Supplies,Product 31,4,1986,0.15,6752.4,1390.86,South,Karnataka
+O00894,2025-06-19,C0184,Furniture,Product 2,3,155,0.1,418.5,21.96,West,Maharashtra
+O00895,2025-10-12,C0185,Furniture,Product 3,8,1692,0.2,10828.8,3012.33,North,Delhi
+O00896,2025-01-16,C0174,Furniture,Product 36,3,1893,0.1,5111.1,1174.07,South,Karnataka
+O00897,2025-05-06,C0071,Electronics,Product 25,3,2244,0.0,6732.0,371.93,South,Karnataka
+O00898,2025-12-02,C0191,Electronics,Product 43,5,3837,0.05,18225.75,2595.53,North,Punjab
+O00899,2025-03-29,C0194,Electronics,Product 45,3,1171,0.05,3337.35,326.79,West,Maharashtra
+O00900,2025-07-11,C0275,Office Supplies,Product 19,4,478,0.2,1529.6,301.07,East,Odisha
+O00901,2025-03-18,C0251,Electronics,Product 14,5,1135,0.2,4540.0,1326.12,East,West Bengal
+O00902,2025-02-11,C0266,Electronics,Product 30,9,3279,0.2,23608.8,3389.43,West,Maharashtra
+O00903,2025-04-02,C0206,Office Supplies,Product 41,8,4153,0.15,28240.4,3306.5,East,Odisha
+O00904,2025-10-26,C0157,Electronics,Product 28,4,3803,0.05,14451.4,2152.9,North,Delhi
+O00905,2025-07-13,C0152,Furniture,Product 29,9,794,0.05,6788.7,1615.07,South,Tamil Nadu
+O00906,2025-09-23,C0219,Office Supplies,Product 29,1,3911,0.2,3128.8,642.28,East,West Bengal
+O00907,2025-08-28,C0092,Furniture,Product 29,8,2697,0.1,19418.4,2827.18,West,Gujarat
+O00908,2025-04-30,C0041,Furniture,Product 18,2,2512,0.2,4019.2,716.21,East,West Bengal
+O00909,2025-04-27,C0101,Electronics,Product 44,6,413,0.2,1982.4,198.39,North,Delhi
+O00910,2025-06-18,C0279,Office Supplies,Product 17,5,1661,0.2,6644.0,1989.87,East,Odisha
+O00911,2025-01-05,C0007,Furniture,Product 31,7,3423,0.2,19168.8,4590.0,East,Odisha
+O00912,2025-12-01,C0283,Electronics,Product 49,4,1819,0.15,6184.6,670.6,South,Tamil Nadu
+O00913,2025-08-28,C0214,Electronics,Product 14,6,1638,0.15,8353.8,2026.07,West,Gujarat
+O00914,2025-08-13,C0005,Furniture,Product 32,3,4830,0.05,13765.5,1739.86,West,Maharashtra
+O00915,2025-12-04,C0276,Electronics,Product 20,7,3587,0.15,21342.65,5137.4,East,Odisha
+O00916,2025-06-16,C0294,Electronics,Product 26,3,2805,0.2,6732.0,1396.62,North,Delhi
+O00917,2025-07-15,C0169,Electronics,Product 37,9,3265,0.05,27915.75,4709.23,South,Tamil Nadu
+O00918,2025-08-20,C0251,Electronics,Product 2,2,4629,0.05,8795.1,510.25,East,West Bengal
+O00919,2025-04-06,C0269,Furniture,Product 5,5,1786,0.05,8483.5,1041.57,South,Karnataka
+O00920,2025-08-21,C0211,Office Supplies,Product 26,1,1507,0.1,1356.3,359.32,North,Punjab
+O00921,2025-03-22,C0106,Office Supplies,Product 9,7,4017,0.0,28119.0,4140.47,North,Delhi
+O00922,2025-04-16,C0159,Office Supplies,Product 38,8,1400,0.2,8960.0,1736.2,East,Odisha
+O00923,2025-04-14,C0205,Electronics,Product 39,1,1268,0.15,1077.8,71.13,West,Gujarat
+O00924,2025-05-07,C0148,Furniture,Product 42,8,4819,0.0,38552.0,9033.61,East,Odisha
+O00925,2025-08-22,C0222,Furniture,Product 30,10,1534,0.15,13039.0,1464.07,East,Odisha
+O00926,2025-07-16,C0276,Furniture,Product 19,1,2063,0.05,1959.85,232.13,South,Karnataka
+O00927,2025-12-08,C0040,Furniture,Product 49,7,4628,0.0,32396.0,9680.87,North,Delhi
+O00928,2025-02-23,C0237,Furniture,Product 2,3,2170,0.05,6184.5,1091.66,East,Odisha
+O00929,2025-02-07,C0129,Furniture,Product 8,7,1692,0.15,10067.4,598.44,West,Gujarat
+O00930,2025-12-30,C0281,Office Supplies,Product 43,8,4071,0.15,27682.8,1856.39,South,Tamil Nadu
+O00931,2025-05-05,C0052,Furniture,Product 12,5,1421,0.05,6749.75,1752.4,West,Maharashtra
+O00932,2025-05-31,C0184,Electronics,Product 12,2,191,0.1,343.8,30.38,North,Punjab
+O00933,2025-04-21,C0158,Furniture,Product 29,1,4383,0.0,4383.0,647.17,North,Delhi
+O00934,2025-01-27,C0103,Furniture,Product 6,4,2145,0.1,7722.0,2140.45,North,Delhi
+O00935,2025-01-09,C0050,Electronics,Product 43,6,1674,0.0,10044.0,1056.05,West,Maharashtra
+O00936,2025-03-27,C0098,Furniture,Product 40,9,982,0.1,7954.2,1039.37,South,Karnataka
+O00937,2025-04-17,C0089,Electronics,Product 1,4,1851,0.0,7404.0,1030.22,West,Gujarat
+O00938,2025-07-25,C0143,Furniture,Product 42,4,3858,0.05,14660.4,974.98,East,West Bengal
+O00939,2025-11-16,C0256,Electronics,Product 7,4,3467,0.1,12481.2,3019.03,East,West Bengal
+O00940,2025-12-31,C0069,Electronics,Product 22,10,2757,0.15,23434.5,5143.29,South,Tamil Nadu
+O00941,2025-03-31,C0230,Electronics,Product 25,6,244,0.2,1171.2,325.62,East,Odisha
+O00942,2025-09-19,C0220,Electronics,Product 49,1,1116,0.1,1004.4,109.58,South,Karnataka
+O00943,2025-05-05,C0193,Electronics,Product 14,6,4185,0.1,22599.0,2271.27,North,Delhi
+O00944,2025-11-25,C0163,Office Supplies,Product 42,10,3735,0.1,33615.0,2809.1,North,Delhi
+O00945,2025-01-21,C0277,Electronics,Product 4,4,2813,0.1,10126.8,1119.64,West,Gujarat
+O00946,2025-12-07,C0004,Office Supplies,Product 5,7,4371,0.1,27537.3,2640.45,South,Karnataka
+O00947,2025-09-09,C0282,Electronics,Product 14,3,1772,0.05,5050.2,368.36,North,Delhi
+O00948,2025-05-01,C0126,Office Supplies,Product 28,8,2651,0.05,20147.6,4642.38,North,Punjab
+O00949,2025-04-01,C0247,Furniture,Product 6,10,3772,0.05,35834.0,4227.16,South,Tamil Nadu
+O00950,2025-07-04,C0222,Electronics,Product 49,8,3715,0.15,25262.0,4454.28,West,Gujarat
+O00951,2025-03-21,C0079,Furniture,Product 36,7,781,0.1,4920.3,978.14,West,Maharashtra
+O00952,2025-03-31,C0247,Furniture,Product 5,5,3815,0.1,17167.5,2468.46,East,Odisha
+O00953,2025-06-20,C0257,Electronics,Product 47,3,1653,0.0,4959.0,263.86,South,Tamil Nadu
+O00954,2025-07-11,C0037,Furniture,Product 27,7,3156,0.15,18778.2,3237.13,West,Gujarat
+O00955,2025-01-20,C0179,Office Supplies,Product 33,3,1691,0.15,4312.05,1247.36,North,Punjab
+O00956,2025-12-30,C0125,Office Supplies,Product 31,1,3256,0.15,2767.6,647.39,West,Gujarat
+O00957,2025-01-18,C0076,Office Supplies,Product 17,3,2240,0.2,5376.0,880.95,East,West Bengal
+O00958,2025-05-07,C0042,Electronics,Product 34,2,3248,0.15,5521.6,1250.74,South,Karnataka
+O00959,2025-04-07,C0196,Furniture,Product 38,5,2575,0.2,10300.0,3006.78,West,Maharashtra
+O00960,2025-06-07,C0108,Electronics,Product 48,10,2921,0.05,27749.5,3253.78,West,Maharashtra
+O00961,2025-07-23,C0214,Electronics,Product 34,8,112,0.0,896.0,60.44,East,West Bengal
+O00962,2025-08-02,C0102,Electronics,Product 32,3,3169,0.05,9031.65,2041.26,East,Odisha
+O00963,2025-04-04,C0094,Office Supplies,Product 49,4,1620,0.05,6156.0,398.57,North,Punjab
+O00964,2025-04-09,C0044,Furniture,Product 25,10,994,0.05,9443.0,660.56,East,Odisha
+O00965,2025-03-05,C0052,Furniture,Product 1,1,4897,0.05,4652.15,788.42,East,West Bengal
+O00966,2025-02-01,C0004,Office Supplies,Product 25,10,442,0.0,4420.0,454.23,East,West Bengal
+O00967,2025-11-05,C0176,Furniture,Product 21,6,3618,0.1,19537.2,2787.89,East,Odisha
+O00968,2025-05-03,C0052,Furniture,Product 1,10,568,0.1,5112.0,1371.39,East,Odisha
+O00969,2025-08-22,C0128,Electronics,Product 24,10,1106,0.2,8848.0,1060.58,West,Maharashtra
+O00970,2025-08-20,C0185,Office Supplies,Product 3,4,125,0.1,450.0,24.37,West,Gujarat
+O00971,2025-06-16,C0179,Office Supplies,Product 28,8,3378,0.2,21619.2,5372.16,West,Maharashtra
+O00972,2025-09-01,C0293,Furniture,Product 46,10,1698,0.05,16131.0,4314.47,North,Punjab
+O00973,2025-09-16,C0240,Furniture,Product 11,2,2568,0.2,4108.8,1219.51,North,Delhi
+O00974,2025-08-17,C0046,Office Supplies,Product 7,9,2073,0.05,17724.15,1824.0,North,Punjab
+O00975,2025-08-11,C0244,Furniture,Product 43,7,2396,0.05,15933.4,3661.4,North,Delhi
+O00976,2025-03-05,C0034,Electronics,Product 42,6,1933,0.2,9278.4,2241.52,South,Tamil Nadu
+O00977,2025-06-25,C0060,Office Supplies,Product 19,9,3679,0.05,31455.45,3330.75,West,Gujarat
+O00978,2025-02-14,C0066,Furniture,Product 21,10,1641,0.0,16410.0,3170.57,North,Delhi
+O00979,2025-07-14,C0217,Electronics,Product 21,10,4487,0.05,42626.5,11158.75,North,Punjab
+O00980,2025-07-06,C0162,Electronics,Product 10,7,175,0.2,980.0,257.83,South,Karnataka
+O00981,2025-06-01,C0018,Office Supplies,Product 39,8,1307,0.2,8364.8,1010.87,South,Tamil Nadu
+O00982,2025-06-13,C0193,Furniture,Product 4,10,4018,0.05,38171.0,6632.45,East,West Bengal
+O00983,2025-06-20,C0201,Office Supplies,Product 20,4,530,0.05,2014.0,532.09,South,Karnataka
+O00984,2025-12-04,C0179,Office Supplies,Product 49,7,2864,0.15,17040.8,3740.02,South,Karnataka
+O00985,2025-07-20,C0281,Office Supplies,Product 26,5,2413,0.05,11461.75,2582.07,West,Maharashtra
+O00986,2025-02-19,C0296,Office Supplies,Product 9,1,2590,0.15,2201.5,470.37,South,Tamil Nadu
+O00987,2025-08-15,C0005,Electronics,Product 24,4,1886,0.05,7166.8,1675.81,West,Gujarat
+O00988,2025-10-22,C0243,Furniture,Product 12,7,1478,0.0,10346.0,765.73,North,Delhi
+O00989,2025-01-27,C0061,Office Supplies,Product 16,7,1317,0.15,7836.15,871.77,North,Punjab
+O00990,2025-07-23,C0046,Office Supplies,Product 50,10,1513,0.15,12860.5,3137.48,West,Gujarat
+O00991,2025-08-26,C0043,Office Supplies,Product 8,8,3109,0.0,24872.0,1989.76,West,Gujarat
+O00992,2025-09-08,C0049,Office Supplies,Product 38,10,4790,0.15,40715.0,4821.93,South,Karnataka
+O00993,2025-04-03,C0167,Office Supplies,Product 5,7,2544,0.2,14246.4,1158.36,West,Gujarat
+O00994,2025-10-03,C0272,Office Supplies,Product 32,1,3325,0.2,2660.0,676.61,South,Tamil Nadu
+O00995,2025-02-02,C0003,Office Supplies,Product 36,2,1580,0.2,2528.0,565.78,North,Delhi
+O00996,2025-08-17,C0045,Electronics,Product 36,3,4811,0.05,13711.35,2922.71,East,West Bengal
+O00997,2025-05-12,C0088,Electronics,Product 28,9,2545,0.1,20614.5,6010.55,North,Delhi
+O00998,2025-12-03,C0228,Furniture,Product 9,1,4355,0.1,3919.5,841.87,North,Delhi
+O00999,2025-10-23,C0051,Office Supplies,Product 43,6,4509,0.2,21643.2,2217.56,West,Gujarat
+O01000,2025-01-23,C0283,Electronics,Product 14,3,2555,0.05,7281.75,2107.02,South,Karnataka
